@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-30T08:46:39Z",
+ "generated_at": "2026-12-01T02:46:23Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-11-30T08:46:39Z",
+   "fetched_at": "2026-12-01T02:46:23Z",
    "ok": true,
    "items": [
     {
@@ -39,9 +39,19 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-11-30T08:46:39Z",
+   "fetched_at": "2026-12-01T02:46:23Z",
    "ok": true,
    "items": [
+    {
+     "title": "NEC、人が気づきにくい心身の変化を捉え、一人ひとりに寄り添った対話を実現するAI技術を開発",
+     "url": "https://jpn.nec.com/press/202612/20261201_02.html",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Open APNに対応する光ネットワークコントローラ技術を開発、大規模実証",
+     "url": "https://jpn.nec.com/press/202612/20261201_01.html",
+     "date": "2026-12-01"
+    },
     {
      "title": "NEC、20の信用金庫が参画するセキュリティワーキンググループを立ち上げ、第1回検討会議を開催",
      "url": "https://jpn.nec.com/press/202611/20261127_01.html",
@@ -56,16 +66,6 @@
      "title": "AIと糖ペプチド解析により、血液で複数のがんを早期に見つける新しいがんスクリーニング法を開発",
      "url": "https://jpn.nec.com/press/202611/20261120_01.html",
      "date": "2026-11-20"
-    },
-    {
-     "title": "BPORTUS・プラリタウン・SMBCバリュークリエーション3社の合併について",
-     "url": "https://jpn.nec.com/press/202611/20261118_01.html",
-     "date": "2026-11-18"
-    },
-    {
-     "title": "NECと日本IBM、国内初方式のハイブリッド型量子安全通信技術の実証に成功",
-     "url": "https://jpn.nec.com/press/202611/20261117_01.html",
-     "date": "2026-11-17"
     }
    ]
   },
@@ -73,7 +73,7 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-11-30T08:46:39Z",
+   "fetched_at": "2026-12-01T02:46:23Z",
    "ok": true,
    "items": [
     {
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-11-30T08:46:39Z",
+   "fetched_at": "2026-12-01T02:46:23Z",
    "ok": true,
    "items": [
     {
@@ -126,7 +126,7 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-11-30T08:46:39Z",
+   "fetched_at": "2026-12-01T02:46:23Z",
    "ok": true,
    "items": [
     {
@@ -160,9 +160,14 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-11-30T08:46:39Z",
+   "fetched_at": "2026-12-01T02:46:23Z",
    "ok": true,
    "items": [
+    {
+     "title": "IoT製品のセキュリティを適正評価する制度への対応支援「JC-STAR適合ラベル申請支援サービス」提供開始 ～適合に必要な対応を明確にし、申請準備の負担と手戻りを軽減～（株式会社ベリサーブ）",
+     "url": "https://www.scsk.jp/news/2026/group/20261201g.html",
+     "date": "2026-12-01"
+    },
     {
      "title": "システム開発・保守の全工程をカバーする「AI駆動開発ワークフロー」の導入開始～品質や信頼性を保ちながら開発・保守のスピードを向上させる高速ウォーターフォール開発を実現～",
      "url": "https://www.scsk.jp/news/2026/press/product/20261130.html",
@@ -182,11 +187,6 @@
      "title": "LGBTQに関する取り組み指標「PRIDE指標」で最高位「ゴールド」を9年連続受賞",
      "url": "https://www.scsk.jp/news/2026/press/management/20261126_2.html",
      "date": "2026-11-26"
-    },
-    {
-     "title": "Red Hat Ecosystem Award Japan 2026において「Partner of the Year」および「Container Champion」の2部門を受賞",
-     "url": "https://www.scsk.jp/news/2026/info/20261125i.html",
-     "date": "2026-11-25"
     }
    ]
   },
@@ -194,7 +194,7 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-11-30T08:46:39Z",
+   "fetched_at": "2026-12-01T02:46:23Z",
    "ok": true,
    "items": [
     {
@@ -228,7 +228,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-11-30T08:46:39Z",
+   "fetched_at": "2026-12-01T02:46:23Z",
    "ok": true,
    "items": [
     {
@@ -262,7 +262,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-11-30T08:46:39Z",
+   "fetched_at": "2026-12-01T02:46:23Z",
    "ok": true,
    "items": [
     {
@@ -296,7 +296,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-11-30T08:46:39Z",
+   "fetched_at": "2026-12-01T02:46:23Z",
    "ok": true,
    "items": [
     {
@@ -330,7 +330,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-11-30T08:46:39Z",
+   "fetched_at": "2026-12-01T02:46:23Z",
    "ok": true,
    "items": [
     {
