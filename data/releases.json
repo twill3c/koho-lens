@@ -1,13 +1,18 @@
 {
- "generated_at": "2026-12-01T02:46:23Z",
+ "generated_at": "2026-12-02T03:12:30Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-01T02:46:23Z",
+   "fetched_at": "2026-12-02T03:12:30Z",
    "ok": true,
    "items": [
+    {
+     "title": "社会運営を最適化する「Intelligent Society」の実現に向けて、デジタルツインの自動組立を可能にするDigital Twin Intelligenceフレームワークを開発",
+     "url": "https://prtimes.jp/main/html/rd/p/000000645.000093942.html",
+     "date": "2026-12-02"
+    },
     {
      "title": "富士通、TOTO様と横浜市立盲特別支援学校様との共創を通じて、触覚と視覚で空間を把握できる「未来のトイレ」体験のプロトタイプを開発",
      "url": "https://prtimes.jp/main/html/rd/p/000000644.000093942.html",
@@ -27,11 +32,6 @@
      "title": "富士通、ファミリーマート様と因果AIを活用した脱炭素製品の購買行動分析と需要創出を目指した実証実験を開始",
      "url": "https://prtimes.jp/main/html/rd/p/000000641.000093942.html",
      "date": "2026-11-20"
-    },
-    {
-     "title": "富士通Japan、AIと米国Paradigmのプラットフォームを活用し、治験候補患者探索の業務効率化の有用性を確認",
-     "url": "https://prtimes.jp/main/html/rd/p/000000638.000093942.html",
-     "date": "2026-11-19"
     }
    ]
   },
@@ -39,9 +39,14 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-01T02:46:23Z",
+   "fetched_at": "2026-12-02T03:12:30Z",
    "ok": true,
    "items": [
+    {
+     "title": "NEC、災害対応の迅速化に向けて、救援・復旧の判断に必要な情報を被災状況の変化に合わせて自律的に取得するAI技術を開発",
+     "url": "https://jpn.nec.com/press/202612/20261202_01.html",
+     "date": "2026-12-02"
+    },
     {
      "title": "NEC、人が気づきにくい心身の変化を捉え、一人ひとりに寄り添った対話を実現するAI技術を開発",
      "url": "https://jpn.nec.com/press/202612/20261201_02.html",
@@ -61,11 +66,6 @@
      "title": "NEC、防衛分野におけるスタートアップ連携を開始",
      "url": "https://jpn.nec.com/press/202611/20261125_01.html",
      "date": "2026-11-25"
-    },
-    {
-     "title": "AIと糖ペプチド解析により、血液で複数のがんを早期に見つける新しいがんスクリーニング法を開発",
-     "url": "https://jpn.nec.com/press/202611/20261120_01.html",
-     "date": "2026-11-20"
     }
    ]
   },
@@ -73,9 +73,24 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-01T02:46:23Z",
+   "fetched_at": "2026-12-02T03:12:30Z",
    "ok": true,
    "items": [
+    {
+     "title": "八洲電機と日立、東京モノレール向けに列車への電力供給を担うフルデジタル直流き電変電所システムを導入へ",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1202b/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "役員(取締役)人事について [日立グローバルライフソリューションズ株式会社]",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1201a/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "日立ブランドの家電をお届けする新会社「KADENOVA(カデノヴァ)株式会社」が事業を開始 [日立グローバルライフソリューションズ株式会社]",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1201/",
+     "date": "2026-12-01"
+    },
     {
      "title": "日立アーバンイノベーション発足、データ駆動の社会インフラと人々の暮らしを支えるミッションクリティカルサービス企業へ",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/11/1130a/",
@@ -85,21 +100,6 @@
      "title": "日立、モノづくりの知識をネットワーク状に構造化したデータベースと生成AIを融合し、意思決定を高度化する「設計製造ナレッジプラットフォーム」をHMAX Industryとして提供開始",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/11/1130/",
      "date": "2026-11-30"
-    },
-    {
-     "title": "アマダと日立、AIエージェントとフィジカルAIの実装により、お客さま工場の自律化に向けた協創を加速",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/11/1126/",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "日立、水戸事業所に鉄道信号システムの新試験棟を建設",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/11/1125/",
-     "date": "2026-11-25"
-    },
-    {
-     "title": "日立、OpenAIのサイバー防御パートナープログラム「Daybreak Defense Network」に参画",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/11/1120a/",
-     "date": "2026-11-20"
     }
    ]
   },
@@ -107,18 +107,13 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-01T02:46:23Z",
+   "fetched_at": "2026-12-02T03:12:30Z",
    "ok": true,
    "items": [
     {
      "title": "生成AIでCOBOLの基幹システムを保守性の高いJavaへ再設計する「クリーンモダナイゼーション™」を提供開始",
      "url": "https://www.nttdata.com/global/ja/news/release/2026/111700",
      "date": "2026-11-17"
-    },
-    {
-     "title": "当社受託システムにおける個人情報漏えいについて",
-     "url": "https://www.nttdata.com/global/ja/news/release/2026/110900",
-     "date": "2026-11-09"
     }
    ]
   },
@@ -126,9 +121,14 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-01T02:46:23Z",
+   "fetched_at": "2026-12-02T03:12:30Z",
    "ok": true,
    "items": [
+    {
+     "title": "野村総合研究所、間接材購買業務のCoupa導入を短期間で実現する「NRIコアモデル for Coupa」をCoupa社と構築し、提供開始",
+     "url": "https://www.nri.com/jp/news/newsrelease/20261202_1.html",
+     "date": "2026-12-02"
+    },
     {
      "title": "野村総合研究所、宇城市と震災復興計画策定支援に関する連携協定を締結",
      "url": "https://www.nri.com/jp/news/newsrelease/20261130_1.html",
@@ -148,11 +148,6 @@
      "title": "野村総合研究所、日本企業を対象に「IT活用実態調査（2026年）」を実施",
      "url": "https://www.nri.com/jp/news/newsrelease/20261120_1.html",
      "date": "2026-11-20"
-    },
-    {
-     "title": "野村ホールディングス・野村総合研究所・BOOSTRY、オンチェーン金融の社会実装に向け協業",
-     "url": "https://www.nri.com/jp/news/info/20261116_1.html",
-     "date": "2026-11-16"
     }
    ]
   },
@@ -160,9 +155,19 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-01T02:46:23Z",
+   "fetched_at": "2026-12-02T03:12:30Z",
    "ok": true,
    "items": [
+    {
+     "title": "SCSK所属パラアスリート 小栗 大地、FIS パラスノーボードワールドカップ ランドグラーフ大会 バンクドスラローム1戦目準優勝、2戦目4位",
+     "url": "https://www.scsk.jp/news/2026/info/20261202i.html",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "人材不足時代、AIで高度化するロボットの社会実装を「品質」で支援「ロボット向け品質向上ソリューション」を提供開始　～機能性・安全性評価・セキュリティの三つの観点から品質向上を支援～（株式会社ベリサーブ）",
+     "url": "https://www.scsk.jp/news/2026/group/20261202g.html",
+     "date": "2026-12-02"
+    },
     {
      "title": "IoT製品のセキュリティを適正評価する制度への対応支援「JC-STAR適合ラベル申請支援サービス」提供開始 ～適合に必要な対応を明確にし、申請準備の負担と手戻りを軽減～（株式会社ベリサーブ）",
      "url": "https://www.scsk.jp/news/2026/group/20261201g.html",
@@ -177,16 +182,6 @@
      "title": "SCSKサービスウェア、業務プロセスコンサルティングサービス「B-RAP」を再設計し、AI-Readyな業務プロセスへの変革を支援 ～300社以上へのBPO実績で蓄積した業務の分岐・判断・例外処理を捉える分析観点を活用～（SCSKサービスウェア株式会社）",
      "url": "https://www.scsk.jp/news/2026/group/20261130g.html",
      "date": "2026-11-30"
-    },
-    {
-     "title": "IDC MarketScapeの国内クラウドプロフェッショナルサービスアセスメントにおいて、「リーダー」に選出",
-     "url": "https://www.scsk.jp/news/2026/press/product/20261126.html",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "LGBTQに関する取り組み指標「PRIDE指標」で最高位「ゴールド」を9年連続受賞",
-     "url": "https://www.scsk.jp/news/2026/press/management/20261126_2.html",
-     "date": "2026-11-26"
     }
    ]
   },
@@ -194,7 +189,7 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-01T02:46:23Z",
+   "fetched_at": "2026-12-02T03:12:30Z",
    "ok": true,
    "items": [
     {
@@ -228,7 +223,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-01T02:46:23Z",
+   "fetched_at": "2026-12-02T03:12:30Z",
    "ok": true,
    "items": [
     {
@@ -262,7 +257,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-01T02:46:23Z",
+   "fetched_at": "2026-12-02T03:12:30Z",
    "ok": true,
    "items": [
     {
@@ -296,7 +291,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-01T02:46:23Z",
+   "fetched_at": "2026-12-02T03:12:30Z",
    "ok": true,
    "items": [
     {
@@ -330,7 +325,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-01T02:46:23Z",
+   "fetched_at": "2026-12-02T03:12:30Z",
    "ok": true,
    "items": [
     {
