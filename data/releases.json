@@ -1,13 +1,23 @@
 {
- "generated_at": "2026-12-03T07:56:24Z",
+ "generated_at": "2026-12-04T08:04:45Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-03T07:56:24Z",
+   "fetched_at": "2026-12-04T08:04:45Z",
    "ok": true,
    "items": [
+    {
+     "title": "計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術でTransformerのLLMを10倍高速化",
+     "url": "https://prtimes.jp/main/html/rd/p/000000647.000093942.html",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "EUの炭素国境調整メカニズム（CBAM）対応に向け、国や地域、企業をまたぐCO2排出量データ連携の実証実験を実施",
+     "url": "https://prtimes.jp/main/html/rd/p/000000646.000093942.html",
+     "date": "2026-12-04"
+    },
     {
      "title": "社会運営を最適化する「Intelligent Society」の実現に向けて、デジタルツインの自動組立を可能にするDigital Twin Intelligenceフレームワークを開発",
      "url": "https://prtimes.jp/main/html/rd/p/000000645.000093942.html",
@@ -22,16 +32,6 @@
      "title": "OpenAIとの連携を拡大し、攻撃者視点で実際に悪用できる脆弱性を特定するサービスを提供開始",
      "url": "https://prtimes.jp/main/html/rd/p/000000643.000093942.html",
      "date": "2026-11-25"
-    },
-    {
-     "title": "AIで離院時刻を予測し、通院時の交通予約を自動化する実証実験を川崎市で開始",
-     "url": "https://prtimes.jp/main/html/rd/p/000000642.000093942.html",
-     "date": "2026-11-24"
-    },
-    {
-     "title": "富士通、ファミリーマート様と因果AIを活用した脱炭素製品の購買行動分析と需要創出を目指した実証実験を開始",
-     "url": "https://prtimes.jp/main/html/rd/p/000000641.000093942.html",
-     "date": "2026-11-20"
     }
    ]
   },
@@ -39,9 +39,14 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-03T07:56:24Z",
+   "fetched_at": "2026-12-04T08:04:45Z",
    "ok": true,
    "items": [
+    {
+     "title": "NEC、Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始",
+     "url": "https://jpn.nec.com/press/202612/20261204_01.html",
+     "date": "2026-12-04"
+    },
     {
      "title": "NEC、気候変動や水セキュリティに関する先進的な取り組みによりCDPから最高評価「Aリスト」企業に8年連続選定",
      "url": "https://jpn.nec.com/press/202612/20261203_02.html",
@@ -61,11 +66,6 @@
      "title": "NEC、人が気づきにくい心身の変化を捉え、一人ひとりに寄り添った対話を実現するAI技術を開発",
      "url": "https://jpn.nec.com/press/202612/20261201_02.html",
      "date": "2026-12-01"
-    },
-    {
-     "title": "Open APNに対応する光ネットワークコントローラ技術を開発、大規模実証",
-     "url": "https://jpn.nec.com/press/202612/20261201_01.html",
-     "date": "2026-12-01"
     }
    ]
   },
@@ -73,7 +73,7 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-03T07:56:24Z",
+   "fetched_at": "2026-12-04T08:04:45Z",
    "ok": true,
    "items": [
     {
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-03T07:56:24Z",
+   "fetched_at": "2026-12-04T08:04:45Z",
    "ok": true,
    "items": [
     {
@@ -126,9 +126,14 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-03T07:56:24Z",
+   "fetched_at": "2026-12-04T08:04:45Z",
    "ok": true,
    "items": [
+    {
+     "title": "「年収の壁」引き上げを知っていて実際に収入を増やしたのは有配偶パート女性で11.2%、アルバイト学生で26.5%にとどまる",
+     "url": "https://www.nri.com/jp/news/newsrelease/20261204_1.html",
+     "date": "2026-12-04"
+    },
     {
      "title": "野村総合研究所、間接材購買業務のCoupa導入を短期間で実現する「NRIコアモデル for Coupa」をCoupa社と構築し、提供開始",
      "url": "https://www.nri.com/jp/news/newsrelease/20261202_1.html",
@@ -148,11 +153,6 @@
      "title": "メディアフォーラム資料「日・米・中における2014年→2025年の価値観変化分析」の一部訂正について",
      "url": "https://www.nri.com/jp/news/info/20261125_1.html",
      "date": "2026-11-25"
-    },
-    {
-     "title": "社員の異動について",
-     "url": "https://www.nri.com/jp/news/newsrelease/20261120_2.html",
-     "date": "2026-11-20"
     }
    ]
   },
@@ -160,9 +160,19 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-03T07:56:24Z",
+   "fetched_at": "2026-12-04T08:04:45Z",
    "ok": true,
    "items": [
+    {
+     "title": "ネットワンシステムズ、福岡県下の自治体が共同利用する「福岡県自治体情報セキュリティクラウド」の構築・移行業務を受注 ～高度なセキュリティ機能を実装するとともに、自治体個別の要件にも柔軟に対応さらに、デジタル化の加速に伴うクラウドサービスの利用拡大も支援～（ネットワンシステムズ株式会社）",
+     "url": "https://www.scsk.jp/news/2026/group/20261204g.html",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "AI駆動開発の品質ノウハウを生かし「QCD」改善支援へ「AIDDカイゼンソリューション」提供開始 ～AI駆動開発の導入からAI生成ソフトウェアの検証まで、顧客課題に応じた4つのサービスを提供～（株式会社ベリサーブ）",
+     "url": "https://www.scsk.jp/news/2026/group/20261204g_2.html",
+     "date": "2026-12-04"
+    },
     {
      "title": "人事異動に関するお知らせ（SCSKサービスウェア株式会社）",
      "url": "https://www.scsk.jp/news/2026/group/20261203g.html",
@@ -177,16 +187,6 @@
      "title": "CDPによる気候変動分野の情報開示で、最高評価の「Aリスト」企業に選定",
      "url": "https://www.scsk.jp/news/2026/info/20261203i.html",
      "date": "2026-12-03"
-    },
-    {
-     "title": "SCSK所属パラアスリート 小栗 大地、FIS パラスノーボードワールドカップ ランドグラーフ大会 バンクドスラローム1戦目準優勝、2戦目4位",
-     "url": "https://www.scsk.jp/news/2026/info/20261202i.html",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "人材不足時代、AIで高度化するロボットの社会実装を「品質」で支援「ロボット向け品質向上ソリューション」を提供開始　～機能性・安全性評価・セキュリティの三つの観点から品質向上を支援～（株式会社ベリサーブ）",
-     "url": "https://www.scsk.jp/news/2026/group/20261202g.html",
-     "date": "2026-12-02"
     }
    ]
   },
@@ -194,7 +194,7 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-03T07:56:24Z",
+   "fetched_at": "2026-12-04T08:04:45Z",
    "ok": true,
    "items": [
     {
@@ -228,7 +228,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-03T07:56:24Z",
+   "fetched_at": "2026-12-04T08:04:45Z",
    "ok": true,
    "items": [
     {
@@ -262,7 +262,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-03T07:56:24Z",
+   "fetched_at": "2026-12-04T08:04:45Z",
    "ok": true,
    "items": [
     {
@@ -296,7 +296,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-03T07:56:24Z",
+   "fetched_at": "2026-12-04T08:04:45Z",
    "ok": true,
    "items": [
     {
@@ -330,7 +330,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-03T07:56:24Z",
+   "fetched_at": "2026-12-04T08:04:45Z",
    "ok": true,
    "items": [
     {
