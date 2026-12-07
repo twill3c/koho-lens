@@ -1,13 +1,18 @@
 {
- "generated_at": "2026-12-06T20:45:34Z",
+ "generated_at": "2026-12-07T08:40:37Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-06T20:45:34Z",
+   "fetched_at": "2026-12-07T08:40:37Z",
    "ok": true,
    "items": [
+    {
+     "title": "富士通グループ、CDPの「気候変動」調査で通算9回目の最高評価を獲得",
+     "url": "https://prtimes.jp/main/html/rd/p/000000649.000093942.html",
+     "date": "2026-12-07"
+    },
     {
      "title": "計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術でTransformerのLLMを10倍高速化",
      "url": "https://prtimes.jp/main/html/rd/p/000000647.000093942.html",
@@ -27,11 +32,6 @@
      "title": "富士通、TOTO様と横浜市立盲特別支援学校様との共創を通じて、触覚と視覚で空間を把握できる「未来のトイレ」体験のプロトタイプを開発",
      "url": "https://prtimes.jp/main/html/rd/p/000000644.000093942.html",
      "date": "2026-11-27"
-    },
-    {
-     "title": "OpenAIとの連携を拡大し、攻撃者視点で実際に悪用できる脆弱性を特定するサービスを提供開始",
-     "url": "https://prtimes.jp/main/html/rd/p/000000643.000093942.html",
-     "date": "2026-11-25"
     }
    ]
   },
@@ -39,9 +39,19 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-06T20:45:34Z",
+   "fetched_at": "2026-12-07T08:40:37Z",
    "ok": true,
    "items": [
+    {
+     "title": "NEC、テクノロジーを社会価値と事業成長につなげる技術戦略を推進",
+     "url": "https://jpn.nec.com/press/202612/20261207_01.html",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "NECとQuEra Computing、量子コンピューティングの産業活用に向けた共同検討に関する覚書を締結",
+     "url": "https://jpn.nec.com/press/202612/20261207_02.html",
+     "date": "2026-12-07"
+    },
     {
      "title": "NEC、Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始",
      "url": "https://jpn.nec.com/press/202612/20261204_01.html",
@@ -56,16 +66,6 @@
      "title": "NEC、国内初、日中の屋外で空間光伝送による量子鍵配送の実証に成功",
      "url": "https://jpn.nec.com/press/202612/20261203_01.html",
      "date": "2026-12-03"
-    },
-    {
-     "title": "NEC、災害対応の迅速化に向けて、救援・復旧の判断に必要な情報を被災状況の変化に合わせて自律的に取得するAI技術を開発",
-     "url": "https://jpn.nec.com/press/202612/20261202_01.html",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "NEC、人が気づきにくい心身の変化を捉え、一人ひとりに寄り添った対話を実現するAI技術を開発",
-     "url": "https://jpn.nec.com/press/202612/20261201_02.html",
-     "date": "2026-12-01"
     }
    ]
   },
@@ -73,9 +73,19 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-06T20:45:34Z",
+   "fetched_at": "2026-12-07T08:40:37Z",
    "ok": true,
    "items": [
+    {
+     "title": "日立産機、「2026年度省エネ大賞」で最高位の経済産業大臣賞を受賞 [株式会社 日立産機システム]",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1207a/",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "日立ハイテク、旭川医科大学と膵がんの早期診断をめざす地域連携プロジェクトに関する実証試験を開始 [株式会社日立ハイテク]",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1207/",
+     "date": "2026-12-07"
+    },
     {
      "title": "日立ハイテクとFractilia社、先端半導体製造に必要な高精度計測の自動化に向けた協創を開始 [株式会社日立ハイテク]",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1203/",
@@ -90,16 +100,6 @@
      "title": "日立エナジー、持続可能なエネルギーの未来に向けたソリューション創出の加速をめざし、「Innovation Challenge」募集開始",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1202c/",
      "date": "2026-12-02"
-    },
-    {
-     "title": "日立、CDP「気候変動」と「ウォーター」の2分野で最高評価「Aリスト」企業に選定",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1202a/",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "八洲電機と日立、東京モノレール向けに列車への電力供給を担うフルデジタル直流き電変電所システムを導入へ",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1202b/",
-     "date": "2026-12-02"
     }
    ]
   },
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-06T20:45:34Z",
+   "fetched_at": "2026-12-07T08:40:37Z",
    "ok": true,
    "items": [
     {
@@ -126,9 +126,14 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-06T20:45:34Z",
+   "fetched_at": "2026-12-07T08:40:37Z",
    "ok": true,
    "items": [
+    {
+     "title": "野村総合研究所、AI駆動時代の統合運用自動化プラットフォーム「mPLAT/Flux」を提供開始",
+     "url": "https://www.nri.com/jp/news/info/20261207_1.html",
+     "date": "2026-12-07"
+    },
     {
      "title": "「年収の壁」引き上げを知っていて実際に収入を増やしたのは有配偶パート女性で11.2%、アルバイト学生で26.5%にとどまる",
      "url": "https://www.nri.com/jp/news/newsrelease/20261204_1.html",
@@ -148,11 +153,6 @@
      "title": "野村総合研究所、宇城市と震災復興計画策定支援に関する連携協定を締結",
      "url": "https://www.nri.com/jp/news/newsrelease/20261130_1.html",
      "date": "2026-11-30"
-    },
-    {
-     "title": "メディアフォーラム資料「日・米・中における2014年→2025年の価値観変化分析」の一部訂正について",
-     "url": "https://www.nri.com/jp/news/info/20261125_1.html",
-     "date": "2026-11-25"
     }
    ]
   },
@@ -160,9 +160,14 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-06T20:45:34Z",
+   "fetched_at": "2026-12-07T08:40:37Z",
    "ok": true,
    "items": [
+    {
+     "title": "SCSK、「2026 Microsoft Partner of the Year Awards」Cloud and AI Endpoints部門のファイナリストに選出～世界4,500件以上のノミネーションの中から選出～",
+     "url": "https://www.scsk.jp/news/2026/info/20261207i.html",
+     "date": "2026-12-07"
+    },
     {
      "title": "ネットワンシステムズ、福岡県下の自治体が共同利用する「福岡県自治体情報セキュリティクラウド」の構築・移行業務を受注 ～高度なセキュリティ機能を実装するとともに、自治体個別の要件にも柔軟に対応さらに、デジタル化の加速に伴うクラウドサービスの利用拡大も支援～（ネットワンシステムズ株式会社）",
      "url": "https://www.scsk.jp/news/2026/group/20261204g.html",
@@ -182,11 +187,6 @@
      "title": "SCSK、日経SDGs経営大賞「審査委員特別賞」を受賞 ～社会貢献活動と人的資本経営などの継続的な取り組みが評価～",
      "url": "https://www.scsk.jp/news/2026/info/20261203i_2.html",
      "date": "2026-12-03"
-    },
-    {
-     "title": "CDPによる気候変動分野の情報開示で、最高評価の「Aリスト」企業に選定",
-     "url": "https://www.scsk.jp/news/2026/info/20261203i.html",
-     "date": "2026-12-03"
     }
    ]
   },
@@ -194,9 +194,14 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-06T20:45:34Z",
+   "fetched_at": "2026-12-07T08:40:37Z",
    "ok": true,
    "items": [
+    {
+     "title": "TISI、IIJ・UPDATERとデータセンターでラック単位のアワリーマッチングを行う国内初の実証を開始",
+     "url": "https://www.tisi.jp/news/2026/tisi_news/20261207_1.html",
+     "date": "2026-12-07"
+    },
     {
      "title": "TISI、API・セキュリティ・データの統合管理を実現するAI活用基盤の提供に向けた取り組みを開始",
      "url": "https://www.tisi.jp/news/2026/tisi_news/20261118_1.html",
@@ -216,11 +221,6 @@
      "title": "ナッジとTISI、「クレカ as a Service （略称：CCaaS）」を活用したカード事業における協業を開始し、地域金融機関向けに専用メニューを提供",
      "url": "https://www.tisi.jp/news/2026/tisi_news/20261105_1.html",
      "date": "2026-11-05"
-    },
-    {
-     "title": "TISIと北海道中央バス、持続可能な観光サービスの実現に向け、AIを活用したモビリティ型音声ガイドを共同開発",
-     "url": "https://www.tisi.jp/news/2026/tisi_news/20261030_2.html",
-     "date": "2026-11-04"
     }
    ]
   },
@@ -228,7 +228,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-06T20:45:34Z",
+   "fetched_at": "2026-12-07T08:40:37Z",
    "ok": true,
    "items": [
     {
@@ -262,7 +262,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-06T20:45:34Z",
+   "fetched_at": "2026-12-07T08:40:37Z",
    "ok": true,
    "items": [
     {
@@ -296,7 +296,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-06T20:45:34Z",
+   "fetched_at": "2026-12-07T08:40:37Z",
    "ok": true,
    "items": [
     {
@@ -330,7 +330,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-06T20:45:34Z",
+   "fetched_at": "2026-12-07T08:40:37Z",
    "ok": true,
    "items": [
     {
