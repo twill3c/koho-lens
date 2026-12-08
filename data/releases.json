@@ -1,13 +1,18 @@
 {
- "generated_at": "2026-12-08T02:23:03Z",
+ "generated_at": "2026-12-08T18:52:28Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-08T02:23:03Z",
+   "fetched_at": "2026-12-08T18:52:28Z",
    "ok": true,
    "items": [
+    {
+     "title": "Gartner(R) Emerging Market Quadrant for Quantum Computing- Established VendorsレポートでPaceSettersの1社として評価",
+     "url": "https://prtimes.jp/main/html/rd/p/000000650.000093942.html",
+     "date": "2026-12-08"
+    },
     {
      "title": "富士通グループ、CDPの「気候変動」調査で通算9回目の最高評価を獲得",
      "url": "https://prtimes.jp/main/html/rd/p/000000649.000093942.html",
@@ -27,11 +32,6 @@
      "title": "社会運営を最適化する「Intelligent Society」の実現に向けて、デジタルツインの自動組立を可能にするDigital Twin Intelligenceフレームワークを開発",
      "url": "https://prtimes.jp/main/html/rd/p/000000645.000093942.html",
      "date": "2026-12-02"
-    },
-    {
-     "title": "富士通、TOTO様と横浜市立盲特別支援学校様との共創を通じて、触覚と視覚で空間を把握できる「未来のトイレ」体験のプロトタイプを開発",
-     "url": "https://prtimes.jp/main/html/rd/p/000000644.000093942.html",
-     "date": "2026-11-27"
     }
    ]
   },
@@ -39,7 +39,7 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-08T02:23:03Z",
+   "fetched_at": "2026-12-08T18:52:28Z",
    "ok": true,
    "items": [
     {
@@ -73,9 +73,14 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-08T02:23:03Z",
+   "fetched_at": "2026-12-08T18:52:28Z",
    "ok": true,
    "items": [
+    {
+     "title": "日立グループの選手が「第64回技能五輪全国大会」および「第46回全国障害者技能競技大会」にて金メダルを獲得",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1208a/",
+     "date": "2026-12-08"
+    },
     {
      "title": "日立、CES 2027に出展、フィジカルAIで進化する社会インフラの未来を紹介",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1208/",
@@ -95,11 +100,6 @@
      "title": "日立ハイテクとFractilia社、先端半導体製造に必要な高精度計測の自動化に向けた協創を開始 [株式会社日立ハイテク]",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1203/",
      "date": "2026-12-03"
-    },
-    {
-     "title": "自己株式の取得状況に関するお知らせ",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1202/",
-     "date": "2026-12-02"
     }
    ]
   },
@@ -107,18 +107,18 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-08T02:23:03Z",
+   "fetched_at": "2026-12-08T18:52:28Z",
    "ok": true,
    "items": [
+    {
+     "title": "Agentic Commerceの社会実装に向けた協業を開始",
+     "url": "https://www.nttdata.com/global/ja/news/release/2026/120800",
+     "date": "2026-12-08"
+    },
     {
      "title": "ローンデジタルプラットフォームにおける個人情報漏えいについて",
      "url": "https://www.nttdata.com/global/ja/news/release/2026/120200",
      "date": "2026-12-02"
-    },
-    {
-     "title": "生成AIでCOBOLの基幹システムを保守性の高いJavaへ再設計する「クリーンモダナイゼーション™」を提供開始",
-     "url": "https://www.nttdata.com/global/ja/news/release/2026/111700",
-     "date": "2026-11-17"
     }
    ]
   },
@@ -126,7 +126,7 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-08T02:23:03Z",
+   "fetched_at": "2026-12-08T18:52:28Z",
    "ok": true,
    "items": [
     {
@@ -160,9 +160,14 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-08T02:23:03Z",
+   "fetched_at": "2026-12-08T18:52:28Z",
    "ok": true,
    "items": [
+    {
+     "title": "メンテナンスによるお問い合わせフォーム一部停止のご案内：2026年12月09日（水）04:00 ～ 08:00",
+     "url": "https://www.scsk.jp/news/2026/info/maintenance20261209.html",
+     "date": "2026-12-08"
+    },
     {
      "title": "SCSK、「2026 Microsoft Partner of the Year Awards」Cloud and AI Endpoints部門のファイナリストに選出～世界4,500件以上のノミネーションの中から選出～",
      "url": "https://www.scsk.jp/news/2026/info/20261207i.html",
@@ -182,11 +187,6 @@
      "title": "人事異動に関するお知らせ（SCSKサービスウェア株式会社）",
      "url": "https://www.scsk.jp/news/2026/group/20261203g.html",
      "date": "2026-12-03"
-    },
-    {
-     "title": "SCSK、日経SDGs経営大賞「審査委員特別賞」を受賞 ～社会貢献活動と人的資本経営などの継続的な取り組みが評価～",
-     "url": "https://www.scsk.jp/news/2026/info/20261203i_2.html",
-     "date": "2026-12-03"
     }
    ]
   },
@@ -194,7 +194,7 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-08T02:23:03Z",
+   "fetched_at": "2026-12-08T18:52:28Z",
    "ok": true,
    "items": [
     {
@@ -228,7 +228,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-08T02:23:03Z",
+   "fetched_at": "2026-12-08T18:52:28Z",
    "ok": true,
    "items": [
     {
@@ -262,7 +262,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-08T02:23:03Z",
+   "fetched_at": "2026-12-08T18:52:28Z",
    "ok": true,
    "items": [
     {
@@ -296,7 +296,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-08T02:23:03Z",
+   "fetched_at": "2026-12-08T18:52:28Z",
    "ok": true,
    "items": [
     {
@@ -330,7 +330,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-08T02:23:03Z",
+   "fetched_at": "2026-12-08T18:52:28Z",
    "ok": true,
    "items": [
     {
