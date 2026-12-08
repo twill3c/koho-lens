@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T08:40:37Z",
+ "generated_at": "2026-12-08T02:23:03Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-07T08:40:37Z",
+   "fetched_at": "2026-12-08T02:23:03Z",
    "ok": true,
    "items": [
     {
@@ -39,7 +39,7 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-07T08:40:37Z",
+   "fetched_at": "2026-12-08T02:23:03Z",
    "ok": true,
    "items": [
     {
@@ -73,9 +73,14 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-07T08:40:37Z",
+   "fetched_at": "2026-12-08T02:23:03Z",
    "ok": true,
    "items": [
+    {
+     "title": "日立、CES 2027に出展、フィジカルAIで進化する社会インフラの未来を紹介",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1208/",
+     "date": "2026-12-08"
+    },
     {
      "title": "日立産機、「2026年度省エネ大賞」で最高位の経済産業大臣賞を受賞 [株式会社 日立産機システム]",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1207a/",
@@ -95,11 +100,6 @@
      "title": "自己株式の取得状況に関するお知らせ",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1202/",
      "date": "2026-12-02"
-    },
-    {
-     "title": "日立エナジー、持続可能なエネルギーの未来に向けたソリューション創出の加速をめざし、「Innovation Challenge」募集開始",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1202c/",
-     "date": "2026-12-02"
     }
    ]
   },
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-07T08:40:37Z",
+   "fetched_at": "2026-12-08T02:23:03Z",
    "ok": true,
    "items": [
     {
@@ -126,9 +126,14 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-07T08:40:37Z",
+   "fetched_at": "2026-12-08T02:23:03Z",
    "ok": true,
    "items": [
+    {
+     "title": "野村総合研究所、レガシーシステムをAI駆動開発に適したJavaシステムへ刷新するソリューションを提供開始",
+     "url": "https://www.nri.com/jp/news/newsrelease/20261208_1.html",
+     "date": "2026-12-08"
+    },
     {
      "title": "野村総合研究所、AI駆動時代の統合運用自動化プラットフォーム「mPLAT/Flux」を提供開始",
      "url": "https://www.nri.com/jp/news/info/20261207_1.html",
@@ -148,11 +153,6 @@
      "title": "野村総合研究所とDigital Asset、Canton Networkを活用したトークン化資産の提供に関する基本合意書を締結",
      "url": "https://www.nri.com/jp/news/info/20261202_1.html",
      "date": "2026-12-02"
-    },
-    {
-     "title": "野村総合研究所、宇城市と震災復興計画策定支援に関する連携協定を締結",
-     "url": "https://www.nri.com/jp/news/newsrelease/20261130_1.html",
-     "date": "2026-11-30"
     }
    ]
   },
@@ -160,7 +160,7 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-07T08:40:37Z",
+   "fetched_at": "2026-12-08T02:23:03Z",
    "ok": true,
    "items": [
     {
@@ -194,13 +194,13 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-07T08:40:37Z",
+   "fetched_at": "2026-12-08T02:23:03Z",
    "ok": true,
    "items": [
     {
      "title": "TISI、IIJ・UPDATERとデータセンターでラック単位のアワリーマッチングを行う国内初の実証を開始",
      "url": "https://www.tisi.jp/news/2026/tisi_news/20261207_1.html",
-     "date": "2026-12-07"
+     "date": "2026-12-08"
     },
     {
      "title": "TISI、API・セキュリティ・データの統合管理を実現するAI活用基盤の提供に向けた取り組みを開始",
@@ -228,7 +228,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-07T08:40:37Z",
+   "fetched_at": "2026-12-08T02:23:03Z",
    "ok": true,
    "items": [
     {
@@ -262,9 +262,19 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-07T08:40:37Z",
+   "fetched_at": "2026-12-08T02:23:03Z",
    "ok": true,
    "items": [
+    {
+     "title": "IBM CEO、耐量子計算機暗号対応への早急な着手を呼びかけ、すでに利用可能なテクノロジーと専門知識を提示",
+     "url": "https://jp.newsroom.ibm.com/2026-12-08-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "IBM、お客様の耐量子計算機暗号対応を強化",
+     "url": "https://jp.newsroom.ibm.com/2026-12-07-blog-ibm-advances-post-quantum-protections-for-clients",
+     "date": "2026-12-07"
+    },
     {
      "title": "IBMとMicrosoft社、業界特化型の変革を実現する新たなAIエージェント・プラットフォームを発表",
      "url": "https://jp.newsroom.ibm.com/2026-11-25-ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation",
@@ -279,16 +289,6 @@
      "title": "NECと日本IBM、国内初方式のハイブリッド型量子安全通信技術の実証に成功",
      "url": "https://jp.newsroom.ibm.com/2026-11-17-nec-and-ibm-japan-demonstrate-japans-first-hybrid-quantum-safe-communication-technology",
      "date": "2026-11-17"
-    },
-    {
-     "title": "Apptio、企業がAI支出とビジネス価値を結び付けられるよう、ポートフォリオを拡張",
-     "url": "https://jp.newsroom.ibm.com/2026-11-16-apptio-expands-portfolio-to-help-enterprises-connect-ai-spending-to-business-value",
-     "date": "2026-11-16"
-    },
-    {
-     "title": "Confluent、リアルタイムな今のビジネス・コンテキストでAIを強化する「ストリームハウス」アーキテクチャーを発表",
-     "url": "https://jp.newsroom.ibm.com/2026-11-13-confluent-introduces-its-streamhouse-architecture-to-power-ai-with-real-time-business-context",
-     "date": "2026-11-13"
     }
    ]
   },
@@ -296,7 +296,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-07T08:40:37Z",
+   "fetched_at": "2026-12-08T02:23:03Z",
    "ok": true,
    "items": [
     {
@@ -330,7 +330,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-07T08:40:37Z",
+   "fetched_at": "2026-12-08T02:23:03Z",
    "ok": true,
    "items": [
     {
