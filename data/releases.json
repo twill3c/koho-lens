@@ -1,13 +1,18 @@
 {
- "generated_at": "2026-12-08T18:52:28Z",
+ "generated_at": "2026-12-09T11:45:32Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-08T18:52:28Z",
+   "fetched_at": "2026-12-09T11:45:32Z",
    "ok": true,
    "items": [
+    {
+     "title": "人とマルチロボットによる高精度かつ安全な協働を支援するフィジカルAIプラットフォーム「Fujitsu Kozuchi Physical OS」のV1.0を開発",
+     "url": "https://prtimes.jp/main/html/rd/p/000000652.000093942.html",
+     "date": "2026-12-09"
+    },
     {
      "title": "Gartner(R) Emerging Market Quadrant for Quantum Computing- Established VendorsレポートでPaceSettersの1社として評価",
      "url": "https://prtimes.jp/main/html/rd/p/000000650.000093942.html",
@@ -27,11 +32,6 @@
      "title": "EUの炭素国境調整メカニズム（CBAM）対応に向け、国や地域、企業をまたぐCO2排出量データ連携の実証実験を実施",
      "url": "https://prtimes.jp/main/html/rd/p/000000646.000093942.html",
      "date": "2026-12-04"
-    },
-    {
-     "title": "社会運営を最適化する「Intelligent Society」の実現に向けて、デジタルツインの自動組立を可能にするDigital Twin Intelligenceフレームワークを開発",
-     "url": "https://prtimes.jp/main/html/rd/p/000000645.000093942.html",
-     "date": "2026-12-02"
     }
    ]
   },
@@ -39,7 +39,7 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-08T18:52:28Z",
+   "fetched_at": "2026-12-09T11:45:32Z",
    "ok": true,
    "items": [
     {
@@ -73,7 +73,7 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-08T18:52:28Z",
+   "fetched_at": "2026-12-09T11:45:32Z",
    "ok": true,
    "items": [
     {
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-08T18:52:28Z",
+   "fetched_at": "2026-12-09T11:45:32Z",
    "ok": true,
    "items": [
     {
@@ -126,7 +126,7 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-08T18:52:28Z",
+   "fetched_at": "2026-12-09T11:45:32Z",
    "ok": true,
    "items": [
     {
@@ -160,12 +160,17 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-08T18:52:28Z",
+   "fetched_at": "2026-12-09T11:45:32Z",
    "ok": true,
    "items": [
     {
-     "title": "メンテナンスによるお問い合わせフォーム一部停止のご案内：2026年12月09日（水）04:00 ～ 08:00",
-     "url": "https://www.scsk.jp/news/2026/info/maintenance20261209.html",
+     "title": "中小企業の脱炭素化と地域社会課題の解決を支援する「CO×COカルテ」　IT協会主催「IT賞（社会・環境価値の創出）」を受賞",
+     "url": "https://www.scsk.jp/news/2026/info/20261209i.html",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "ネットワンシステムズ、同志社大学のDX推進（DDX）を支える全学ネットワークを構築 ～全アクセスポイントのWi-Fi 7化等による高速化・IoT活用拡大、マルチクラウドの一元保護・不正アクセス時の侵害対策の強化、有事に備えた通信履歴の可視化・追跡～（ネットワンシステムズ株式会社）",
+     "url": "https://www.scsk.jp/news/2026/group/20261208g.html",
      "date": "2026-12-08"
     },
     {
@@ -182,11 +187,6 @@
      "title": "AI駆動開発の品質ノウハウを生かし「QCD」改善支援へ「AIDDカイゼンソリューション」提供開始 ～AI駆動開発の導入からAI生成ソフトウェアの検証まで、顧客課題に応じた4つのサービスを提供～（株式会社ベリサーブ）",
      "url": "https://www.scsk.jp/news/2026/group/20261204g_2.html",
      "date": "2026-12-04"
-    },
-    {
-     "title": "人事異動に関するお知らせ（SCSKサービスウェア株式会社）",
-     "url": "https://www.scsk.jp/news/2026/group/20261203g.html",
-     "date": "2026-12-03"
     }
    ]
   },
@@ -194,13 +194,13 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-08T18:52:28Z",
+   "fetched_at": "2026-12-09T11:45:32Z",
    "ok": true,
    "items": [
     {
      "title": "TISI、IIJ・UPDATERとデータセンターでラック単位のアワリーマッチングを行う国内初の実証を開始",
      "url": "https://www.tisi.jp/news/2026/tisi_news/20261207_1.html",
-     "date": "2026-12-08"
+     "date": "2026-12-09"
     },
     {
      "title": "TISI、API・セキュリティ・データの統合管理を実現するAI活用基盤の提供に向けた取り組みを開始",
@@ -228,7 +228,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-08T18:52:28Z",
+   "fetched_at": "2026-12-09T11:45:32Z",
    "ok": true,
    "items": [
     {
@@ -262,7 +262,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-08T18:52:28Z",
+   "fetched_at": "2026-12-09T11:45:32Z",
    "ok": true,
    "items": [
     {
@@ -296,7 +296,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-08T18:52:28Z",
+   "fetched_at": "2026-12-09T11:45:32Z",
    "ok": true,
    "items": [
     {
@@ -330,7 +330,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-08T18:52:28Z",
+   "fetched_at": "2026-12-09T11:45:32Z",
    "ok": true,
    "items": [
     {
