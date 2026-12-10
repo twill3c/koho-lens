@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T11:45:32Z",
+ "generated_at": "2026-12-10T03:24:33Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-09T11:45:32Z",
+   "fetched_at": "2026-12-10T03:24:33Z",
    "ok": true,
    "items": [
     {
@@ -39,9 +39,14 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-09T11:45:32Z",
+   "fetched_at": "2026-12-10T03:24:33Z",
    "ok": true,
    "items": [
+    {
+     "title": "NEC、総務省「高信頼データ連携基盤構築事業」に参画し「データ信用保証機構」の設計から実証・社会実装までの取り組みを開始",
+     "url": "https://jpn.nec.com/press/202612/20261210_01.html",
+     "date": "2026-12-10"
+    },
     {
      "title": "NEC、テクノロジーを社会価値と事業成長につなげる技術戦略を推進",
      "url": "https://jpn.nec.com/press/202612/20261207_01.html",
@@ -61,11 +66,6 @@
      "title": "NEC、気候変動や水セキュリティに関する先進的な取り組みによりCDPから最高評価「Aリスト」企業に8年連続選定",
      "url": "https://jpn.nec.com/press/202612/20261203_02.html",
      "date": "2026-12-03"
-    },
-    {
-     "title": "NEC、国内初、日中の屋外で空間光伝送による量子鍵配送の実証に成功",
-     "url": "https://jpn.nec.com/press/202612/20261203_01.html",
-     "date": "2026-12-03"
     }
    ]
   },
@@ -73,9 +73,14 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-09T11:45:32Z",
+   "fetched_at": "2026-12-10T03:24:33Z",
    "ok": true,
    "items": [
+    {
+     "title": "日立、NVIDIAの最新世代ラックに対応し、迅速な導入・柔軟な拡張を実現する「モジュール型AIデータセンター」の標準モデルを策定",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1210/",
+     "date": "2026-12-10"
+    },
     {
      "title": "日立グループの選手が「第64回技能五輪全国大会」および「第46回全国障害者技能競技大会」にて金メダルを獲得",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1208a/",
@@ -95,11 +100,6 @@
      "title": "日立ハイテク、旭川医科大学と膵がんの早期診断をめざす地域連携プロジェクトに関する実証試験を開始 [株式会社日立ハイテク]",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1207/",
      "date": "2026-12-07"
-    },
-    {
-     "title": "日立ハイテクとFractilia社、先端半導体製造に必要な高精度計測の自動化に向けた協創を開始 [株式会社日立ハイテク]",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1203/",
-     "date": "2026-12-03"
     }
    ]
   },
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-09T11:45:32Z",
+   "fetched_at": "2026-12-10T03:24:33Z",
    "ok": true,
    "items": [
     {
@@ -126,7 +126,7 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-09T11:45:32Z",
+   "fetched_at": "2026-12-10T03:24:33Z",
    "ok": true,
    "items": [
     {
@@ -160,9 +160,19 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-09T11:45:32Z",
+   "fetched_at": "2026-12-10T03:24:33Z",
    "ok": true,
    "items": [
+    {
+     "title": "次世代の金融業務を支える統合ブランド「PIACE」を展開～第一弾「PIACE Gateway」でSwift APIサービス連携し、業務高度化を支援～",
+     "url": "https://www.scsk.jp/news/2026/press/product/20261210.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "物理操作を含むテストをロボット×AIで自動化「車載HILテスト高度自動化サービス」を提供開始 ～人からロボットへの移行で、繰り返し・長時間テストの作業工数を70％削減～（株式会社ベリサーブ）",
+     "url": "https://www.scsk.jp/news/2026/group/20261210g.html",
+     "date": "2026-12-10"
+    },
     {
      "title": "中小企業の脱炭素化と地域社会課題の解決を支援する「CO×COカルテ」　IT協会主催「IT賞（社会・環境価値の創出）」を受賞",
      "url": "https://www.scsk.jp/news/2026/info/20261209i.html",
@@ -177,16 +187,6 @@
      "title": "SCSK、「2026 Microsoft Partner of the Year Awards」Cloud and AI Endpoints部門のファイナリストに選出～世界4,500件以上のノミネーションの中から選出～",
      "url": "https://www.scsk.jp/news/2026/info/20261207i.html",
      "date": "2026-12-07"
-    },
-    {
-     "title": "ネットワンシステムズ、福岡県下の自治体が共同利用する「福岡県自治体情報セキュリティクラウド」の構築・移行業務を受注 ～高度なセキュリティ機能を実装するとともに、自治体個別の要件にも柔軟に対応さらに、デジタル化の加速に伴うクラウドサービスの利用拡大も支援～（ネットワンシステムズ株式会社）",
-     "url": "https://www.scsk.jp/news/2026/group/20261204g.html",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "AI駆動開発の品質ノウハウを生かし「QCD」改善支援へ「AIDDカイゼンソリューション」提供開始 ～AI駆動開発の導入からAI生成ソフトウェアの検証まで、顧客課題に応じた4つのサービスを提供～（株式会社ベリサーブ）",
-     "url": "https://www.scsk.jp/news/2026/group/20261204g_2.html",
-     "date": "2026-12-04"
     }
    ]
   },
@@ -194,7 +194,7 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-09T11:45:32Z",
+   "fetched_at": "2026-12-10T03:24:33Z",
    "ok": true,
    "items": [
     {
@@ -228,7 +228,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-09T11:45:32Z",
+   "fetched_at": "2026-12-10T03:24:33Z",
    "ok": true,
    "items": [
     {
@@ -262,7 +262,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-09T11:45:32Z",
+   "fetched_at": "2026-12-10T03:24:33Z",
    "ok": true,
    "items": [
     {
@@ -296,7 +296,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-09T11:45:32Z",
+   "fetched_at": "2026-12-10T03:24:33Z",
    "ok": true,
    "items": [
     {
@@ -330,9 +330,14 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-09T11:45:32Z",
+   "fetched_at": "2026-12-10T03:24:33Z",
    "ok": true,
    "items": [
+    {
+     "title": "「SuperStream-NX」に新機能「AIマニュアル検索」を搭載 自然言語による質問で操作方法を調べる負担を軽減",
+     "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026/pr-1210",
+     "date": "2026-12-10"
+    },
     {
      "title": "「マネージドSOCサービス」の機能を強化 インシデントの早期検知から再発防止まで一貫支援 監視対象を拡大し、AIによる相関分析・初動対応を自動化",
      "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026/pr-1124",
@@ -344,13 +349,8 @@
      "date": "2026-11-12"
     },
     {
-     "title": "キヤノンITSが日本オペレーションズ・リサーチ学会「第46回事例研究賞」を受賞 20銀行・全国約3万台のATMへの現金装填計画を自動立案する数理技術が評価",
-     "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026/pr-1029",
-     "date": "2026-10-29"
-    },
-    {
-     "title": "2025年",
-     "url": "https://www.canon-its.co.jp/corporate/newsrelease/2025",
+     "title": "2026年",
+     "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026",
      "date": "2026-11-04"
     }
    ]
