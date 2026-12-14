@@ -1,13 +1,18 @@
 {
- "generated_at": "2026-12-13T21:59:39Z",
+ "generated_at": "2026-12-14T14:36:49Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-13T21:59:39Z",
+   "fetched_at": "2026-12-14T14:36:49Z",
    "ok": true,
    "items": [
+    {
+     "title": "富士通、UNHCRと3年間のパートナーシップを開始し、ケニア・ルワンダの難民・受入コミュニティの子どもや若者の教育と自立を支援",
+     "url": "https://prtimes.jp/main/html/rd/p/000000654.000093942.html",
+     "date": "2026-12-14"
+    },
     {
      "title": "人とマルチロボットによる高精度かつ安全な協働を支援するフィジカルAIプラットフォーム「Fujitsu Kozuchi Physical OS」のV1.0を開発",
      "url": "https://prtimes.jp/main/html/rd/p/000000652.000093942.html",
@@ -27,11 +32,6 @@
      "title": "計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術でTransformerのLLMを10倍高速化",
      "url": "https://prtimes.jp/main/html/rd/p/000000647.000093942.html",
      "date": "2026-12-04"
-    },
-    {
-     "title": "EUの炭素国境調整メカニズム（CBAM）対応に向け、国や地域、企業をまたぐCO2排出量データ連携の実証実験を実施",
-     "url": "https://prtimes.jp/main/html/rd/p/000000646.000093942.html",
-     "date": "2026-12-04"
     }
    ]
   },
@@ -39,9 +39,14 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-13T21:59:39Z",
+   "fetched_at": "2026-12-14T14:36:49Z",
    "ok": true,
    "items": [
+    {
+     "title": "NEC、約200体のAI社員を人が統治する「AI-Workforce Intelligence Operations Center」の運用を開始",
+     "url": "https://jpn.nec.com/press/202612/20261214_01.html",
+     "date": "2026-12-14"
+    },
     {
      "title": "NEC、総務省「高信頼データ連携基盤構築事業」に参画し「データ信用保証機構」の設計から実証・社会実装までの取り組みを開始",
      "url": "https://jpn.nec.com/press/202612/20261210_01.html",
@@ -61,11 +66,6 @@
      "title": "NEC、Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始",
      "url": "https://jpn.nec.com/press/202612/20261204_01.html",
      "date": "2026-12-04"
-    },
-    {
-     "title": "NEC、気候変動や水セキュリティに関する先進的な取り組みによりCDPから最高評価「Aリスト」企業に8年連続選定",
-     "url": "https://jpn.nec.com/press/202612/20261203_02.html",
-     "date": "2026-12-03"
     }
    ]
   },
@@ -73,9 +73,14 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-13T21:59:39Z",
+   "fetched_at": "2026-12-14T14:36:49Z",
    "ok": true,
    "items": [
+    {
+     "title": "日立ハイテクアナリシス、世界トップレベルの高い分析精度と操作性向上を実現した熱機械分析装置「NEXTA TMAシリーズ」を発売 [株式会社日立ハイテク]",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1214/",
+     "date": "2026-12-14"
+    },
     {
      "title": "AI & Security Strategy Update Session",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1211b/",
@@ -95,11 +100,6 @@
      "title": "日立、NVIDIAの最新世代ラックに対応し、迅速な導入・柔軟な拡張を実現する「モジュール型AIデータセンター」の標準モデルを策定",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1210/",
      "date": "2026-12-10"
-    },
-    {
-     "title": "日立グループの選手が「第64回技能五輪全国大会」および「第46回全国障害者技能競技大会」にて金メダルを獲得",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1208a/",
-     "date": "2026-12-08"
     }
    ]
   },
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-13T21:59:39Z",
+   "fetched_at": "2026-12-14T14:36:49Z",
    "ok": true,
    "items": [
     {
@@ -131,7 +131,7 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-13T21:59:39Z",
+   "fetched_at": "2026-12-14T14:36:49Z",
    "ok": true,
    "items": [
     {
@@ -165,7 +165,7 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-13T21:59:39Z",
+   "fetched_at": "2026-12-14T14:36:49Z",
    "ok": true,
    "items": [
     {
@@ -199,7 +199,7 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-13T21:59:39Z",
+   "fetched_at": "2026-12-14T14:36:49Z",
    "ok": true,
    "items": [
     {
@@ -233,7 +233,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-13T21:59:39Z",
+   "fetched_at": "2026-12-14T14:36:49Z",
    "ok": true,
    "items": [
     {
@@ -267,9 +267,14 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-13T21:59:39Z",
+   "fetched_at": "2026-12-14T14:36:49Z",
    "ok": true,
    "items": [
+    {
+     "title": "Xリーグ、rtv、日本IBM、AIを活用した映像制作でアメリカンフットボールのファン層拡大を目指す",
+     "url": "https://jp.newsroom.ibm.com/2026-12-14-X-League-rtv-IBM-Japan-Develop-Video-Production-Solution-Powered-by-IBMBob",
+     "date": "2026-12-14"
+    },
     {
      "title": "IBM、量子事業の規模を発表、今後10年以内に年間300億ドルの売上高を生み出す可能性を示す",
      "url": "https://jp.newsroom.ibm.com/2026-12-11-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade",
@@ -289,11 +294,6 @@
      "title": "IBMとMicrosoft社、業界特化型の変革を実現する新たなAIエージェント・プラットフォームを発表",
      "url": "https://jp.newsroom.ibm.com/2026-11-25-ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation",
      "date": "2026-11-25"
-    },
-    {
-     "title": "IBM Digital Sovereignty Index：AI時代、企業にはコントロールの確立だけではなく、その証明が求められる",
-     "url": "https://jp.newsroom.ibm.com/2026-11-20-ibm-digital-sovereignty-index-in-the-ai-era,-control-is-no-longer-enough-enterprises-must-prove-it",
-     "date": "2026-11-20"
     }
    ]
   },
@@ -301,7 +301,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-13T21:59:39Z",
+   "fetched_at": "2026-12-14T14:36:49Z",
    "ok": true,
    "items": [
     {
@@ -335,7 +335,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-13T21:59:39Z",
+   "fetched_at": "2026-12-14T14:36:49Z",
    "ok": true,
    "items": [
     {
