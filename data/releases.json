@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T14:36:49Z",
+ "generated_at": "2026-12-15T14:14:13Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-14T14:36:49Z",
+   "fetched_at": "2026-12-15T14:14:13Z",
    "ok": true,
    "items": [
     {
@@ -39,9 +39,19 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-14T14:36:49Z",
+   "fetched_at": "2026-12-15T14:14:13Z",
    "ok": true,
    "items": [
+    {
+     "title": "自己株式の公開買付けの結果及び自己株式の取得終了に関するお知らせ",
+     "url": "https://jpn.nec.com/press/202612/20261215_01.html",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "NEC、防衛関連技術をデュアルユース活用し海中の藻場計測を実施、Jブルークレジット認証を取得",
+     "url": "https://jpn.nec.com/press/202612/20261215_02.html",
+     "date": "2026-12-15"
+    },
     {
      "title": "NEC、約200体のAI社員を人が統治する「AI-Workforce Intelligence Operations Center」の運用を開始",
      "url": "https://jpn.nec.com/press/202612/20261214_01.html",
@@ -56,16 +66,6 @@
      "title": "NEC、テクノロジーを社会価値と事業成長につなげる技術戦略を推進",
      "url": "https://jpn.nec.com/press/202612/20261207_01.html",
      "date": "2026-12-07"
-    },
-    {
-     "title": "NECとQuEra Computing、量子コンピューティングの産業活用に向けた共同検討に関する覚書を締結",
-     "url": "https://jpn.nec.com/press/202612/20261207_02.html",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "NEC、Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始",
-     "url": "https://jpn.nec.com/press/202612/20261204_01.html",
-     "date": "2026-12-04"
     }
    ]
   },
@@ -73,7 +73,7 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-14T14:36:49Z",
+   "fetched_at": "2026-12-15T14:14:13Z",
    "ok": true,
    "items": [
     {
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-14T14:36:49Z",
+   "fetched_at": "2026-12-15T14:14:13Z",
    "ok": true,
    "items": [
     {
@@ -131,9 +131,14 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-14T14:36:49Z",
+   "fetched_at": "2026-12-15T14:14:13Z",
    "ok": true,
    "items": [
+    {
+     "title": "野村総合研究所、Claude Partner Networkの正規リセラープログラムに新たに参加",
+     "url": "https://www.nri.com/jp/news/info/20261215_1.html",
+     "date": "2026-12-15"
+    },
     {
      "title": "野村総合研究所、レガシーシステムをAI駆動開発に適したJavaシステムへ刷新するソリューションを提供開始",
      "url": "https://www.nri.com/jp/news/newsrelease/20261208_1.html",
@@ -153,11 +158,6 @@
      "title": "野村総合研究所、間接材購買業務のCoupa導入を短期間で実現する「NRIコアモデル for Coupa」をCoupa社と構築し、提供開始",
      "url": "https://www.nri.com/jp/news/newsrelease/20261202_1.html",
      "date": "2026-12-02"
-    },
-    {
-     "title": "野村総合研究所とDigital Asset、Canton Networkを活用したトークン化資産の提供に関する基本合意書を締結",
-     "url": "https://www.nri.com/jp/news/info/20261202_1.html",
-     "date": "2026-12-02"
     }
    ]
   },
@@ -165,9 +165,14 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-14T14:36:49Z",
+   "fetched_at": "2026-12-15T14:14:13Z",
    "ok": true,
    "items": [
+    {
+     "title": "企業のAI活用をPoCから本番業務へ「NebulaShift AI-Readyデータ基盤」AWS版を提供開始～業務データを文脈でつなぎ、AIの回答根拠と導入効果を可視化～",
+     "url": "https://www.scsk.jp/news/2026/info/20261215i.html",
+     "date": "2026-12-15"
+    },
     {
      "title": "徳島県内企業の健康経営を“自走化”へ 阿波銀行、阿波銀コンサルティング、SCSKの3社、「あわぎん健康経営実践ゼミ」を開講～徳島県内企業への健康経営の実践・浸透を支援し、人材確保・生産性向上を実現～",
      "url": "https://www.scsk.jp/news/2026/press/product/20261211.html",
@@ -187,11 +192,6 @@
      "title": "中小企業の脱炭素化と地域社会課題の解決を支援する「CO×COカルテ」　IT協会主催「IT賞（社会・環境価値の創出）」を受賞",
      "url": "https://www.scsk.jp/news/2026/info/20261209i.html",
      "date": "2026-12-09"
-    },
-    {
-     "title": "ネットワンシステムズ、同志社大学のDX推進（DDX）を支える全学ネットワークを構築 ～全アクセスポイントのWi-Fi 7化等による高速化・IoT活用拡大、マルチクラウドの一元保護・不正アクセス時の侵害対策の強化、有事に備えた通信履歴の可視化・追跡～（ネットワンシステムズ株式会社）",
-     "url": "https://www.scsk.jp/news/2026/group/20261208g.html",
-     "date": "2026-12-08"
     }
    ]
   },
@@ -199,7 +199,7 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-14T14:36:49Z",
+   "fetched_at": "2026-12-15T14:14:13Z",
    "ok": true,
    "items": [
     {
@@ -233,7 +233,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-14T14:36:49Z",
+   "fetched_at": "2026-12-15T14:14:13Z",
    "ok": true,
    "items": [
     {
@@ -267,9 +267,14 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-14T14:36:49Z",
+   "fetched_at": "2026-12-15T14:14:13Z",
    "ok": true,
    "items": [
+    {
+     "title": "IBV調査「2027年5つのトレンド」日本語版を公開　- 2027年、経営を動かす5つの潮流と、経営層に求められる選択",
+     "url": "https://jp.newsroom.ibm.com/2026-12-15-blog-five-forces-business-leaders-will-navigate-in-2027",
+     "date": "2026-12-15"
+    },
     {
      "title": "Xリーグ、rtv、日本IBM、AIを活用した映像制作でアメリカンフットボールのファン層拡大を目指す",
      "url": "https://jp.newsroom.ibm.com/2026-12-14-X-League-rtv-IBM-Japan-Develop-Video-Production-Solution-Powered-by-IBMBob",
@@ -289,11 +294,6 @@
      "title": "IBM、お客様の耐量子計算機暗号対応を強化",
      "url": "https://jp.newsroom.ibm.com/2026-12-07-blog-ibm-advances-post-quantum-protections-for-clients",
      "date": "2026-12-07"
-    },
-    {
-     "title": "IBMとMicrosoft社、業界特化型の変革を実現する新たなAIエージェント・プラットフォームを発表",
-     "url": "https://jp.newsroom.ibm.com/2026-11-25-ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation",
-     "date": "2026-11-25"
     }
    ]
   },
@@ -301,7 +301,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-14T14:36:49Z",
+   "fetched_at": "2026-12-15T14:14:13Z",
    "ok": true,
    "items": [
     {
@@ -335,7 +335,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-14T14:36:49Z",
+   "fetched_at": "2026-12-15T14:14:13Z",
    "ok": true,
    "items": [
     {
@@ -356,7 +356,7 @@
     {
      "title": "2026年",
      "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026",
-     "date": "2026-11-04"
+     "date": "2026-12-15"
     }
    ]
   }
