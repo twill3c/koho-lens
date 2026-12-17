@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T06:15:05Z",
+ "generated_at": "2026-12-17T13:34:11Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-17T06:15:05Z",
+   "fetched_at": "2026-12-17T13:34:11Z",
    "ok": true,
    "items": [
     {
@@ -39,7 +39,7 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-17T06:15:05Z",
+   "fetched_at": "2026-12-17T13:34:11Z",
    "ok": true,
    "items": [
     {
@@ -73,7 +73,7 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-17T06:15:05Z",
+   "fetched_at": "2026-12-17T13:34:11Z",
    "ok": true,
    "items": [
     {
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-17T06:15:05Z",
+   "fetched_at": "2026-12-17T13:34:11Z",
    "ok": true,
    "items": [
     {
@@ -131,7 +131,7 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-17T06:15:05Z",
+   "fetched_at": "2026-12-17T13:34:11Z",
    "ok": true,
    "items": [
     {
@@ -165,9 +165,14 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-17T06:15:05Z",
+   "fetched_at": "2026-12-17T13:34:11Z",
    "ok": true,
    "items": [
+    {
+     "title": "メンテナンスによるお問い合わせフォーム一部停止のご案内：2026年12月17日（木）22:00 ～ 12月18日（金）08:00",
+     "url": "https://www.scsk.jp/news/2026/info/maintenance20261218.html",
+     "date": "2026-12-17"
+    },
     {
      "title": "企業のAI活用をPoCから本番業務へ「NebulaShift AI-Readyデータ基盤」AWS版を提供開始～業務データを文脈でつなぎ、AIの回答根拠と導入効果を可視化～",
      "url": "https://www.scsk.jp/news/2026/info/20261215i.html",
@@ -187,11 +192,6 @@
      "title": "物理操作を含むテストをロボット×AIで自動化「車載HILテスト高度自動化サービス」を提供開始 ～人からロボットへの移行で、繰り返し・長時間テストの作業工数を70％削減～（株式会社ベリサーブ）",
      "url": "https://www.scsk.jp/news/2026/group/20261210g.html",
      "date": "2026-12-10"
-    },
-    {
-     "title": "中小企業の脱炭素化と地域社会課題の解決を支援する「CO×COカルテ」　IT協会主催「IT賞（社会・環境価値の創出）」を受賞",
-     "url": "https://www.scsk.jp/news/2026/info/20261209i.html",
-     "date": "2026-12-09"
     }
    ]
   },
@@ -199,7 +199,7 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-17T06:15:05Z",
+   "fetched_at": "2026-12-17T13:34:11Z",
    "ok": true,
    "items": [
     {
@@ -233,7 +233,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-17T06:15:05Z",
+   "fetched_at": "2026-12-17T13:34:11Z",
    "ok": true,
    "items": [
     {
@@ -267,7 +267,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-17T06:15:05Z",
+   "fetched_at": "2026-12-17T13:34:11Z",
    "ok": true,
    "items": [
     {
@@ -301,7 +301,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-17T06:15:05Z",
+   "fetched_at": "2026-12-17T13:34:11Z",
    "ok": true,
    "items": [
     {
@@ -335,7 +335,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-17T06:15:05Z",
+   "fetched_at": "2026-12-17T13:34:11Z",
    "ok": true,
    "items": [
     {
