@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T22:19:27Z",
+ "generated_at": "2026-12-18T05:40:57Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-17T22:19:27Z",
+   "fetched_at": "2026-12-18T05:40:57Z",
    "ok": true,
    "items": [
     {
@@ -39,7 +39,7 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-17T22:19:27Z",
+   "fetched_at": "2026-12-18T05:40:57Z",
    "ok": true,
    "items": [
     {
@@ -73,7 +73,7 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-17T22:19:27Z",
+   "fetched_at": "2026-12-18T05:40:57Z",
    "ok": true,
    "items": [
     {
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-17T22:19:27Z",
+   "fetched_at": "2026-12-18T05:40:57Z",
    "ok": true,
    "items": [
     {
@@ -131,7 +131,7 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-17T22:19:27Z",
+   "fetched_at": "2026-12-18T05:40:57Z",
    "ok": true,
    "items": [
     {
@@ -165,9 +165,14 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-17T22:19:27Z",
+   "fetched_at": "2026-12-18T05:40:57Z",
    "ok": true,
    "items": [
+    {
+     "title": "次世代の金融業務を支える統合ブランド「PIACE」を展開 ～第一弾「PIACE Gateway」でSwift API の活用を加速し、業務高度化を支援～",
+     "url": "https://www.scsk.jp/news/2026/press/product/20261218.html",
+     "date": "2026-12-18"
+    },
     {
      "title": "企業のAI活用をPoCから本番業務へ「NebulaShift AI-Readyデータ基盤」AWS版を提供開始～業務データを文脈でつなぎ、AIの回答根拠と導入効果を可視化～",
      "url": "https://www.scsk.jp/news/2026/info/20261215i.html",
@@ -177,11 +182,6 @@
      "title": "徳島県内企業の健康経営を“自走化”へ 阿波銀行、阿波銀コンサルティング、SCSKの3社、「あわぎん健康経営実践ゼミ」を開講～徳島県内企業への健康経営の実践・浸透を支援し、人材確保・生産性向上を実現～",
      "url": "https://www.scsk.jp/news/2026/press/product/20261211.html",
      "date": "2026-12-11"
-    },
-    {
-     "title": "次世代の金融業務を支える統合ブランド「PIACE」を展開～第一弾「PIACE Gateway」でSwift APIサービス連携し、業務高度化を支援～",
-     "url": "https://www.scsk.jp/news/2026/press/product/20261210.html",
-     "date": "2026-12-10"
     },
     {
      "title": "物理操作を含むテストをロボット×AIで自動化「車載HILテスト高度自動化サービス」を提供開始 ～人からロボットへの移行で、繰り返し・長時間テストの作業工数を70％削減～（株式会社ベリサーブ）",
@@ -199,7 +199,7 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-17T22:19:27Z",
+   "fetched_at": "2026-12-18T05:40:57Z",
    "ok": true,
    "items": [
     {
@@ -233,7 +233,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-17T22:19:27Z",
+   "fetched_at": "2026-12-18T05:40:57Z",
    "ok": true,
    "items": [
     {
@@ -267,9 +267,14 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-17T22:19:27Z",
+   "fetched_at": "2026-12-18T05:40:57Z",
    "ok": true,
    "items": [
+    {
+     "title": "IBMとAWS社、認定AIエージェントの企業規模での展開と量子コンピューティングのリスクへの対応を支援する新たな協業体制を発表",
+     "url": "https://jp.newsroom.ibm.com/2026-12-17-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+     "date": "2026-12-18"
+    },
     {
      "title": "IBV調査「2027年5つのトレンド」日本語版を公開　- 2027年、経営を動かす5つの潮流と、経営層に求められる選択",
      "url": "https://jp.newsroom.ibm.com/2026-12-15-blog-five-forces-business-leaders-will-navigate-in-2027",
@@ -289,11 +294,6 @@
      "title": "IBM CEO、耐量子計算機暗号対応への早急な着手を呼びかけ、すでに利用可能なテクノロジーと専門知識を提示",
      "url": "https://jp.newsroom.ibm.com/2026-12-08-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today",
      "date": "2026-12-08"
-    },
-    {
-     "title": "IBM、お客様の耐量子計算機暗号対応を強化",
-     "url": "https://jp.newsroom.ibm.com/2026-12-07-blog-ibm-advances-post-quantum-protections-for-clients",
-     "date": "2026-12-07"
     }
    ]
   },
@@ -301,7 +301,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-17T22:19:27Z",
+   "fetched_at": "2026-12-18T05:40:57Z",
    "ok": true,
    "items": [
     {
@@ -335,9 +335,14 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-17T22:19:27Z",
+   "fetched_at": "2026-12-18T05:40:57Z",
    "ok": true,
    "items": [
+    {
+     "title": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援",
+     "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026/pr-1218",
+     "date": "2026-12-18"
+    },
     {
      "title": "アプリケーション開発プラットフォーム「WebPerformer-NX」 システムの企画構想から開発・運用までを伴走支援する新サービスを提供開始",
      "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026/pr-1216",
@@ -347,11 +352,6 @@
      "title": "「SuperStream-NX」に新機能「AIマニュアル検索」を搭載 自然言語による質問で操作方法を調べる負担を軽減",
      "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026/pr-1210",
      "date": "2026-12-10"
-    },
-    {
-     "title": "「マネージドSOCサービス」の機能を強化 インシデントの早期検知から再発防止まで一貫支援 監視対象を拡大し、AIによる相関分析・初動対応を自動化",
-     "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026/pr-1124",
-     "date": "2026-11-24"
     },
     {
      "title": "2026年",
