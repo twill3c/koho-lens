@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T13:06:54Z",
+ "generated_at": "2026-12-18T22:14:25Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-18T13:06:54Z",
+   "fetched_at": "2026-12-18T22:14:25Z",
    "ok": true,
    "items": [
     {
@@ -39,7 +39,7 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-18T13:06:54Z",
+   "fetched_at": "2026-12-18T22:14:25Z",
    "ok": true,
    "items": [
     {
@@ -73,9 +73,19 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-18T13:06:54Z",
+   "fetched_at": "2026-12-18T22:14:25Z",
    "ok": true,
    "items": [
+    {
+     "title": "冷蔵庫の自動製氷用給水ポンプ部品における食品衛生法不適合について [日立グローバルライフソリューションズ株式会社]",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1218/",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "日立エナジー、電力価格予測レポート「Japan Power Reference Case」2026年度版提供開始",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1218a/",
+     "date": "2026-12-18"
+    },
     {
      "title": "日立と東芝が台湾向け高速鉄道車両12編成の追加契約を約1,240億円で締結",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1217b/",
@@ -90,16 +100,6 @@
      "title": "「社会インフラを支え、革新する日立」の姿を伝える新企業CMの放映を開始",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1217/",
      "date": "2026-12-17"
-    },
-    {
-     "title": "日立ハイテクアナリシス、世界トップレベルの高い分析精度と操作性向上を実現した熱機械分析装置「NEXTA TMAシリーズ」を発売 [株式会社日立ハイテク]",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1214/",
-     "date": "2026-12-14"
-    },
-    {
-     "title": "AI & Security Strategy Update Session",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1211b/",
-     "date": "2026-12-11"
     }
    ]
   },
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-18T13:06:54Z",
+   "fetched_at": "2026-12-18T22:14:25Z",
    "ok": true,
    "items": [
     {
@@ -131,7 +131,7 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-18T13:06:54Z",
+   "fetched_at": "2026-12-18T22:14:25Z",
    "ok": true,
    "items": [
     {
@@ -165,7 +165,7 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-18T13:06:54Z",
+   "fetched_at": "2026-12-18T22:14:25Z",
    "ok": true,
    "items": [
     {
@@ -199,7 +199,7 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-18T13:06:54Z",
+   "fetched_at": "2026-12-18T22:14:25Z",
    "ok": true,
    "items": [
     {
@@ -233,7 +233,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-18T13:06:54Z",
+   "fetched_at": "2026-12-18T22:14:25Z",
    "ok": true,
    "items": [
     {
@@ -267,7 +267,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-18T13:06:54Z",
+   "fetched_at": "2026-12-18T22:14:25Z",
    "ok": true,
    "items": [
     {
@@ -301,7 +301,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-18T13:06:54Z",
+   "fetched_at": "2026-12-18T22:14:25Z",
    "ok": true,
    "items": [
     {
@@ -335,7 +335,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-18T13:06:54Z",
+   "fetched_at": "2026-12-18T22:14:25Z",
    "ok": true,
    "items": [
     {
