@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T05:57:48Z",
+ "generated_at": "2026-12-21T15:53:15Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-21T05:57:48Z",
+   "fetched_at": "2026-12-21T15:53:15Z",
    "ok": true,
    "items": [
     {
@@ -39,7 +39,7 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-21T05:57:48Z",
+   "fetched_at": "2026-12-21T15:53:15Z",
    "ok": true,
    "items": [
     {
@@ -73,7 +73,7 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-21T05:57:48Z",
+   "fetched_at": "2026-12-21T15:53:15Z",
    "ok": true,
    "items": [
     {
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-21T05:57:48Z",
+   "fetched_at": "2026-12-21T15:53:15Z",
    "ok": true,
    "items": [
     {
@@ -136,7 +136,7 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-21T05:57:48Z",
+   "fetched_at": "2026-12-21T15:53:15Z",
    "ok": true,
    "items": [
     {
@@ -170,7 +170,7 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-21T05:57:48Z",
+   "fetched_at": "2026-12-21T15:53:15Z",
    "ok": true,
    "items": [
     {
@@ -204,7 +204,7 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-21T05:57:48Z",
+   "fetched_at": "2026-12-21T15:53:15Z",
    "ok": true,
    "items": [
     {
@@ -238,19 +238,9 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-21T05:57:48Z",
+   "fetched_at": "2026-12-21T15:53:15Z",
    "ok": true,
    "items": [
-    {
-     "title": "testpageJP-DHC-manual-122126",
-     "url": "https://newsroom.accenture.jp/jp/news/2018/testpagejp-dhc-manual-122126",
-     "date": "2018-12-21"
-    },
-    {
-     "title": "testpageJP-DHC-schedule-122126",
-     "url": "https://newsroom.accenture.jp/jp/news/2018/testpagejp-dhc-schedule-122126",
-     "date": "2018-12-21"
-    },
     {
      "title": "グローバルセキュリティエキスパート株式会社に対する公開買付けが成立",
      "url": "https://newsroom.accenture.jp/jp/news/2026/accenture-to-acquire-global-security-experts-in-japan",
@@ -265,6 +255,16 @@
      "title": "アクセンチュア、AI時代のサイバー脅威と地政学リスクに対応し、重要インフラの防御を支える統合サイバーセキュリティプラットフォームを強化",
      "url": "https://newsroom.accenture.jp/jp/news/2026/accenture-to-strengthen-critical-infrastructure-defense-with-end-to-end-cybersecurity-platform-in-age-of-ai-driven-cyber-threats-and-geopolitical-risk",
      "date": "2026-07-01"
+    },
+    {
+     "title": "アクセンチュア、WorkdayとFDEプログラムを開始し、エージェント型AI時代の業務のあり方を変革",
+     "url": "https://newsroom.accenture.jp/jp/news/2026/accenture-launches-forward-deployed-engineering-program-with-workday-to-reinvent-work-for-the-agentic-ai-era",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "グローバルセキュリティエキスパートの完全子会社化に向けた公開買付けの開始を決定",
+     "url": "https://newsroom.accenture.jp/jp/news/2026/accenture-to-launch-tender-offer-for-global-security-experts",
+     "date": "2026-10-30"
     }
    ]
   },
@@ -272,7 +272,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-21T05:57:48Z",
+   "fetched_at": "2026-12-21T15:53:15Z",
    "ok": true,
    "items": [
     {
@@ -306,7 +306,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-21T05:57:48Z",
+   "fetched_at": "2026-12-21T15:53:15Z",
    "ok": true,
    "items": [
     {
@@ -340,7 +340,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-21T05:57:48Z",
+   "fetched_at": "2026-12-21T15:53:15Z",
    "ok": true,
    "items": [
     {
