@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T21:48:53Z",
+ "generated_at": "2026-12-21T05:57:48Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-20T21:48:53Z",
+   "fetched_at": "2026-12-21T05:57:48Z",
    "ok": true,
    "items": [
     {
@@ -39,7 +39,7 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-20T21:48:53Z",
+   "fetched_at": "2026-12-21T05:57:48Z",
    "ok": true,
    "items": [
     {
@@ -73,9 +73,14 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-20T21:48:53Z",
+   "fetched_at": "2026-12-21T05:57:48Z",
    "ok": true,
    "items": [
+    {
+     "title": "新潟県十日町市の社会的処方の取組「とおかまち健康の処方箋」導入による健康指標の改善を確認",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1221/",
+     "date": "2026-12-21"
+    },
     {
      "title": "冷蔵庫の自動製氷用給水ポンプ部品における食品衛生法不適合について [日立グローバルライフソリューションズ株式会社]",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1218/",
@@ -95,11 +100,6 @@
      "title": "役員(執行役)の担当変更について",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1217a/",
      "date": "2026-12-17"
-    },
-    {
-     "title": "「社会インフラを支え、革新する日立」の姿を伝える新企業CMの放映を開始",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1217/",
-     "date": "2026-12-17"
     }
    ]
   },
@@ -107,9 +107,14 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-20T21:48:53Z",
+   "fetched_at": "2026-12-21T05:57:48Z",
    "ok": true,
    "items": [
+    {
+     "title": "AI・量子時代を見据え、耐量子計算機暗号（PQC）への移行支援コンサルティングサービスを幅広い業界に拡大",
+     "url": "https://www.nttdata.com/global/ja/news/release/2026/122100",
+     "date": "2026-12-21"
+    },
     {
      "title": "共同利用型生成AIサービス「LITRON® Generative Assistant on finposs®」を信用金庫業界に提供",
      "url": "https://www.nttdata.com/global/ja/news/release/2026/121100",
@@ -131,9 +136,19 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-20T21:48:53Z",
+   "fetched_at": "2026-12-21T05:57:48Z",
    "ok": true,
    "items": [
+    {
+     "title": "野村総合研究所、「就業者負担軽減支援金」の給付対象者像を分析",
+     "url": "https://www.nri.com/jp/news/newsrelease/20261221_1.html",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "野村総合研究所、CDP「気候変動」「水セキュリティ」の2分野で最高評価の「Aリスト」企業に選定",
+     "url": "https://www.nri.com/jp/news/info/20261221_1.html",
+     "date": "2026-12-21"
+    },
     {
      "title": "野村総合研究所、アジアで初めて生成AIゲートウェイ「LiteLLM」の商用ライセンス取り扱いを開始",
      "url": "https://www.nri.com/jp/news/info/20261216_1.html",
@@ -148,16 +163,6 @@
      "title": "野村総合研究所、レガシーシステムをAI駆動開発に適したJavaシステムへ刷新するソリューションを提供開始",
      "url": "https://www.nri.com/jp/news/newsrelease/20261208_1.html",
      "date": "2026-12-08"
-    },
-    {
-     "title": "野村総合研究所、AI駆動時代の統合運用自動化プラットフォーム「mPLAT/Flux」を提供開始",
-     "url": "https://www.nri.com/jp/news/info/20261207_1.html",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "「年収の壁」引き上げを知っていて実際に収入を増やしたのは有配偶パート女性で11.2%、アルバイト学生で26.5%にとどまる",
-     "url": "https://www.nri.com/jp/news/newsrelease/20261204_1.html",
-     "date": "2026-12-04"
     }
    ]
   },
@@ -165,9 +170,14 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-20T21:48:53Z",
+   "fetched_at": "2026-12-21T05:57:48Z",
    "ok": true,
    "items": [
+    {
+     "title": "シーメンスの産業セキュリティ技術とベリサーブの品質保証の知見を結集 製造業のサイバーセキュリティ強化を支援 ～CRA対応を起点に、製品・装置から工場・製造現場までセキュリティ対策を拡充～（株式会社ベリサーブ）",
+     "url": "https://www.scsk.jp/news/2026/group/20261221g.html",
+     "date": "2026-12-21"
+    },
     {
      "title": "次世代の金融業務を支える統合ブランド「PIACE」を展開 ～第一弾「PIACE Gateway」でSwift API の活用を加速し、業務高度化を支援～",
      "url": "https://www.scsk.jp/news/2026/press/product/20261218.html",
@@ -187,11 +197,6 @@
      "title": "物理操作を含むテストをロボット×AIで自動化「車載HILテスト高度自動化サービス」を提供開始 ～人からロボットへの移行で、繰り返し・長時間テストの作業工数を70％削減～（株式会社ベリサーブ）",
      "url": "https://www.scsk.jp/news/2026/group/20261210g.html",
      "date": "2026-12-10"
-    },
-    {
-     "title": "中小企業の脱炭素化と地域社会課題の解決を支援する「CO×COカルテ」　IT協会主催「IT賞（社会・環境価値の創出）」を受賞",
-     "url": "https://www.scsk.jp/news/2026/info/20261209i.html",
-     "date": "2026-12-09"
     }
    ]
   },
@@ -199,9 +204,14 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-20T21:48:53Z",
+   "fetched_at": "2026-12-21T05:57:48Z",
    "ok": true,
    "items": [
+    {
+     "title": "TISIとJDA、地域企業の社債セキュリティトークン活用拡大に向けた業務提携契約を締結",
+     "url": "https://www.tisi.jp/news/2026/tisi_news/20261221_1.html",
+     "date": "2026-12-21"
+    },
     {
      "title": "TISI、再生可能エネルギーの発電量と電力使用量を1時間単位で照合する「アワリーマッチングサービス」を提供開始",
      "url": "https://www.tisi.jp/news/2026/tisi_news/20261216_1.html",
@@ -221,11 +231,6 @@
      "title": "TISI、Bリーグの全国統合データ基盤を構築",
      "url": "https://www.tisi.jp/news/2026/tisi_news/20261116_1.html",
      "date": "2026-11-16"
-    },
-    {
-     "title": "TISI、顔映像から心拍数などのバイタルデータを測定可能なAI 技術を有する FaceHeart に出資",
-     "url": "https://www.tisi.jp/news/2026/tisi_news/20261106_1.html",
-     "date": "2026-11-06"
     }
    ]
   },
@@ -233,9 +238,19 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-20T21:48:53Z",
+   "fetched_at": "2026-12-21T05:57:48Z",
    "ok": true,
    "items": [
+    {
+     "title": "testpageJP-DHC-manual-122126",
+     "url": "https://newsroom.accenture.jp/jp/news/2018/testpagejp-dhc-manual-122126",
+     "date": "2018-12-21"
+    },
+    {
+     "title": "testpageJP-DHC-schedule-122126",
+     "url": "https://newsroom.accenture.jp/jp/news/2018/testpagejp-dhc-schedule-122126",
+     "date": "2018-12-21"
+    },
     {
      "title": "グローバルセキュリティエキスパート株式会社に対する公開買付けが成立",
      "url": "https://newsroom.accenture.jp/jp/news/2026/accenture-to-acquire-global-security-experts-in-japan",
@@ -250,16 +265,6 @@
      "title": "アクセンチュア、AI時代のサイバー脅威と地政学リスクに対応し、重要インフラの防御を支える統合サイバーセキュリティプラットフォームを強化",
      "url": "https://newsroom.accenture.jp/jp/news/2026/accenture-to-strengthen-critical-infrastructure-defense-with-end-to-end-cybersecurity-platform-in-age-of-ai-driven-cyber-threats-and-geopolitical-risk",
      "date": "2026-07-01"
-    },
-    {
-     "title": "アクセンチュア、WorkdayとFDEプログラムを開始し、エージェント型AI時代の業務のあり方を変革",
-     "url": "https://newsroom.accenture.jp/jp/news/2026/accenture-launches-forward-deployed-engineering-program-with-workday-to-reinvent-work-for-the-agentic-ai-era",
-     "date": "2026-11-18"
-    },
-    {
-     "title": "グローバルセキュリティエキスパートの完全子会社化に向けた公開買付けの開始を決定",
-     "url": "https://newsroom.accenture.jp/jp/news/2026/accenture-to-launch-tender-offer-for-global-security-experts",
-     "date": "2026-10-30"
     }
    ]
   },
@@ -267,7 +272,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-20T21:48:53Z",
+   "fetched_at": "2026-12-21T05:57:48Z",
    "ok": true,
    "items": [
     {
@@ -301,7 +306,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-20T21:48:53Z",
+   "fetched_at": "2026-12-21T05:57:48Z",
    "ok": true,
    "items": [
     {
@@ -335,9 +340,14 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-20T21:48:53Z",
+   "fetched_at": "2026-12-21T05:57:48Z",
    "ok": true,
    "items": [
+    {
+     "title": "キヤノンITSの特許 関東地方発明表彰「発明奨励賞」を受賞 対話型応答機能を備えたアプリケーションの構築技術",
+     "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026/pr-1221",
+     "date": "2026-12-21"
+    },
     {
      "title": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援",
      "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026/pr-1218",
@@ -347,11 +357,6 @@
      "title": "アプリケーション開発プラットフォーム「WebPerformer-NX」 システムの企画構想から開発・運用までを伴走支援する新サービスを提供開始",
      "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026/pr-1216",
      "date": "2026-12-16"
-    },
-    {
-     "title": "「SuperStream-NX」に新機能「AIマニュアル検索」を搭載 自然言語による質問で操作方法を調べる負担を軽減",
-     "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026/pr-1210",
-     "date": "2026-12-10"
     },
     {
      "title": "2026年",
