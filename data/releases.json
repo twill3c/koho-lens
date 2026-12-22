@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T00:52:20Z",
+ "generated_at": "2026-12-22T14:26:08Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-22T00:52:20Z",
+   "fetched_at": "2026-12-22T14:26:08Z",
    "ok": true,
    "items": [
     {
@@ -39,7 +39,7 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-22T00:52:20Z",
+   "fetched_at": "2026-12-22T14:26:08Z",
    "ok": true,
    "items": [
     {
@@ -73,9 +73,14 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-22T00:52:20Z",
+   "fetched_at": "2026-12-22T14:26:08Z",
    "ok": true,
    "items": [
+    {
+     "title": "北九州市において、区役所業務改革に向けた閉域環境での生成AI活用実証を開始",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1222/",
+     "date": "2026-12-22"
+    },
     {
      "title": "新潟県十日町市の社会的処方の取組「とおかまち健康の処方箋」導入による健康指標の改善を確認",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1221/",
@@ -95,11 +100,6 @@
      "title": "日立と東芝が台湾向け高速鉄道車両12編成の追加契約を約1,240億円で締結",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1217b/",
      "date": "2026-12-17"
-    },
-    {
-     "title": "役員(執行役)の担当変更について",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1217a/",
-     "date": "2026-12-17"
     }
    ]
   },
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-22T00:52:20Z",
+   "fetched_at": "2026-12-22T14:26:08Z",
    "ok": true,
    "items": [
     {
@@ -136,9 +136,19 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-22T00:52:20Z",
+   "fetched_at": "2026-12-22T14:26:08Z",
    "ok": true,
    "items": [
+    {
+     "title": "社員の異動について",
+     "url": "https://www.nri.com/jp/news/newsrelease/20261222_2.html",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "野村総合研究所、企業のマーケティング知見を資産化する「AIマーケター」の構築・活用を支援",
+     "url": "https://www.nri.com/jp/news/newsrelease/20261222_1.html",
+     "date": "2026-12-22"
+    },
     {
      "title": "野村総合研究所、「就業者負担軽減支援金」の給付対象者像を分析",
      "url": "https://www.nri.com/jp/news/newsrelease/20261221_1.html",
@@ -153,16 +163,6 @@
      "title": "野村総合研究所、アジアで初めて生成AIゲートウェイ「LiteLLM」の商用ライセンス取り扱いを開始",
      "url": "https://www.nri.com/jp/news/info/20261216_1.html",
      "date": "2026-12-16"
-    },
-    {
-     "title": "野村総合研究所、Claude Partner Networkの正規リセラープログラムに新たに参加",
-     "url": "https://www.nri.com/jp/news/info/20261215_1.html",
-     "date": "2026-12-15"
-    },
-    {
-     "title": "野村総合研究所、レガシーシステムをAI駆動開発に適したJavaシステムへ刷新するソリューションを提供開始",
-     "url": "https://www.nri.com/jp/news/newsrelease/20261208_1.html",
-     "date": "2026-12-08"
     }
    ]
   },
@@ -170,9 +170,14 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-22T00:52:20Z",
+   "fetched_at": "2026-12-22T14:26:08Z",
    "ok": true,
    "items": [
+    {
+     "title": "「世界を変えるIT会社になれ。」今田美桜さん出演の新テレビCM「BIG NEWS」篇 2026年12月26日(土)より放送開始",
+     "url": "https://www.scsk.jp/news/2026/press/management/20261222.html",
+     "date": "2026-12-22"
+    },
     {
      "title": "シーメンスの産業セキュリティ技術とベリサーブの品質保証の知見を結集 製造業のサイバーセキュリティ強化を支援 ～CRA対応を起点に、製品・装置から工場・製造現場までセキュリティ対策を拡充～（株式会社ベリサーブ）",
      "url": "https://www.scsk.jp/news/2026/group/20261221g.html",
@@ -192,11 +197,6 @@
      "title": "徳島県内企業の健康経営を“自走化”へ 阿波銀行、阿波銀コンサルティング、SCSKの3社、「あわぎん健康経営実践ゼミ」を開講～徳島県内企業への健康経営の実践・浸透を支援し、人材確保・生産性向上を実現～",
      "url": "https://www.scsk.jp/news/2026/press/product/20261211.html",
      "date": "2026-12-11"
-    },
-    {
-     "title": "物理操作を含むテストをロボット×AIで自動化「車載HILテスト高度自動化サービス」を提供開始 ～人からロボットへの移行で、繰り返し・長時間テストの作業工数を70％削減～（株式会社ベリサーブ）",
-     "url": "https://www.scsk.jp/news/2026/group/20261210g.html",
-     "date": "2026-12-10"
     }
    ]
   },
@@ -204,13 +204,13 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-22T00:52:20Z",
+   "fetched_at": "2026-12-22T14:26:08Z",
    "ok": true,
    "items": [
     {
      "title": "TISIとJDA、地域企業の社債セキュリティトークン活用拡大に向けた業務提携契約を締結",
      "url": "https://www.tisi.jp/news/2026/tisi_news/20261221_1.html",
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     {
      "title": "TISI、再生可能エネルギーの発電量と電力使用量を1時間単位で照合する「アワリーマッチングサービス」を提供開始",
@@ -238,7 +238,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-22T00:52:20Z",
+   "fetched_at": "2026-12-22T14:26:08Z",
    "ok": true,
    "items": [
     {
@@ -272,7 +272,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-22T00:52:20Z",
+   "fetched_at": "2026-12-22T14:26:08Z",
    "ok": true,
    "items": [
     {
@@ -306,7 +306,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-22T00:52:20Z",
+   "fetched_at": "2026-12-22T14:26:08Z",
    "ok": true,
    "items": [
     {
@@ -340,7 +340,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-22T00:52:20Z",
+   "fetched_at": "2026-12-22T14:26:08Z",
    "ok": true,
    "items": [
     {
@@ -361,7 +361,7 @@
     {
      "title": "2026年",
      "url": "https://www.canon-its.co.jp/corporate/newsrelease/2026",
-     "date": "2026-12-15"
+     "date": "2026-12-22"
     }
    ]
   }
