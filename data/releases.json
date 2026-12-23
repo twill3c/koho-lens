@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T23:23:39Z",
+ "generated_at": "2026-12-23T06:20:07Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-22T23:23:39Z",
+   "fetched_at": "2026-12-23T06:20:07Z",
    "ok": true,
    "items": [
     {
@@ -39,7 +39,7 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-22T23:23:39Z",
+   "fetched_at": "2026-12-23T06:20:07Z",
    "ok": true,
    "items": [
     {
@@ -73,9 +73,14 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-22T23:23:39Z",
+   "fetched_at": "2026-12-23T06:20:07Z",
    "ok": true,
    "items": [
+    {
+     "title": "京都大学と日立、AIで材料研究から実用化までを加速する共同プロジェクトを開始",
+     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1223/",
+     "date": "2026-12-23"
+    },
     {
      "title": "北九州市において、区役所業務改革に向けた閉域環境での生成AI活用実証を開始",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1222/",
@@ -95,11 +100,6 @@
      "title": "日立エナジー、電力価格予測レポート「Japan Power Reference Case」2026年度版提供開始",
      "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1218a/",
      "date": "2026-12-18"
-    },
-    {
-     "title": "日立と東芝が台湾向け高速鉄道車両12編成の追加契約を約1,240億円で締結",
-     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1217b/",
-     "date": "2026-12-17"
     }
    ]
   },
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-22T23:23:39Z",
+   "fetched_at": "2026-12-23T06:20:07Z",
    "ok": true,
    "items": [
     {
@@ -136,7 +136,7 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-22T23:23:39Z",
+   "fetched_at": "2026-12-23T06:20:07Z",
    "ok": true,
    "items": [
     {
@@ -170,9 +170,14 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-22T23:23:39Z",
+   "fetched_at": "2026-12-23T06:20:07Z",
    "ok": true,
    "items": [
+    {
+     "title": "SCSK、栃木県芳賀町とフィジカルAIの技術検証に関する協定を締結～地域課題解決に向けた技術活用の可能性を検証～",
+     "url": "https://www.scsk.jp/news/2026/info/20261223i.html",
+     "date": "2026-12-23"
+    },
     {
      "title": "「世界を変えるIT会社になれ。」今田美桜さん出演の新テレビCM「BIG NEWS」篇 2026年12月26日(土)より放送開始",
      "url": "https://www.scsk.jp/news/2026/press/management/20261222.html",
@@ -192,11 +197,6 @@
      "title": "企業のAI活用をPoCから本番業務へ「NebulaShift AI-Readyデータ基盤」AWS版を提供開始～業務データを文脈でつなぎ、AIの回答根拠と導入効果を可視化～",
      "url": "https://www.scsk.jp/news/2026/info/20261215i.html",
      "date": "2026-12-15"
-    },
-    {
-     "title": "徳島県内企業の健康経営を“自走化”へ 阿波銀行、阿波銀コンサルティング、SCSKの3社、「あわぎん健康経営実践ゼミ」を開講～徳島県内企業への健康経営の実践・浸透を支援し、人材確保・生産性向上を実現～",
-     "url": "https://www.scsk.jp/news/2026/press/product/20261211.html",
-     "date": "2026-12-11"
     }
    ]
   },
@@ -204,7 +204,7 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-22T23:23:39Z",
+   "fetched_at": "2026-12-23T06:20:07Z",
    "ok": true,
    "items": [
     {
@@ -238,9 +238,14 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-22T23:23:39Z",
+   "fetched_at": "2026-12-23T06:20:07Z",
    "ok": true,
    "items": [
+    {
+     "title": "アクセンチュア最新調査――大企業のサイバーセキュリティ対策はAIによる脅威の進化に追いつかず",
+     "url": "https://newsroom.accenture.jp/jp/news/2026/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-new-accenture-research",
+     "date": "2026-12-23"
+    },
     {
      "title": "グローバルセキュリティエキスパート株式会社に対する公開買付けが成立",
      "url": "https://newsroom.accenture.jp/jp/news/2026/accenture-to-acquire-global-security-experts-in-japan",
@@ -260,11 +265,6 @@
      "title": "アクセンチュア、WorkdayとFDEプログラムを開始し、エージェント型AI時代の業務のあり方を変革",
      "url": "https://newsroom.accenture.jp/jp/news/2026/accenture-launches-forward-deployed-engineering-program-with-workday-to-reinvent-work-for-the-agentic-ai-era",
      "date": "2026-11-18"
-    },
-    {
-     "title": "グローバルセキュリティエキスパートの完全子会社化に向けた公開買付けの開始を決定",
-     "url": "https://newsroom.accenture.jp/jp/news/2026/accenture-to-launch-tender-offer-for-global-security-experts",
-     "date": "2026-10-30"
     }
    ]
   },
@@ -272,7 +272,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-22T23:23:39Z",
+   "fetched_at": "2026-12-23T06:20:07Z",
    "ok": true,
    "items": [
     {
@@ -306,7 +306,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-22T23:23:39Z",
+   "fetched_at": "2026-12-23T06:20:07Z",
    "ok": true,
    "items": [
     {
@@ -340,7 +340,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-22T23:23:39Z",
+   "fetched_at": "2026-12-23T06:20:07Z",
    "ok": true,
    "items": [
     {
