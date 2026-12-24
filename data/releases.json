@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T23:20:01Z",
+ "generated_at": "2026-12-24T06:29:00Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-23T23:20:01Z",
+   "fetched_at": "2026-12-24T06:29:00Z",
    "ok": true,
    "items": [
     {
@@ -39,8 +39,8 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-23T14:10:02Z",
-   "ok": false,
+   "fetched_at": "2026-12-24T06:29:00Z",
+   "ok": true,
    "items": [
     {
      "title": "自己株式の公開買付けの結果及び自己株式の取得終了に関するお知らせ",
@@ -73,7 +73,7 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-23T23:20:01Z",
+   "fetched_at": "2026-12-24T06:29:00Z",
    "ok": true,
    "items": [
     {
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-23T23:20:01Z",
+   "fetched_at": "2026-12-24T06:29:00Z",
    "ok": true,
    "items": [
     {
@@ -136,7 +136,7 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-23T23:20:01Z",
+   "fetched_at": "2026-12-24T06:29:00Z",
    "ok": true,
    "items": [
     {
@@ -170,9 +170,19 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-23T23:20:01Z",
+   "fetched_at": "2026-12-24T06:29:00Z",
    "ok": true,
    "items": [
+    {
+     "title": "人事異動に関するお知らせ（株式会社ベリサーブ）",
+     "url": "https://www.scsk.jp/news/2026/group/20261224g.html",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "SCSK、「2026 Microsoft Japan Partner of the Year Awards」を受賞～「AI Business Solutions - Secure AI Productivity」部門で選出～",
+     "url": "https://www.scsk.jp/news/2026/info/20261224i.html",
+     "date": "2026-12-24"
+    },
     {
      "title": "SCSK、栃木県芳賀町とフィジカルAIの技術検証に関する協定を締結～地域課題解決に向けた技術活用の可能性を検証～",
      "url": "https://www.scsk.jp/news/2026/info/20261223i.html",
@@ -187,16 +197,6 @@
      "title": "シーメンスの産業セキュリティ技術とベリサーブの品質保証の知見を結集 製造業のサイバーセキュリティ強化を支援 ～CRA対応を起点に、製品・装置から工場・製造現場までセキュリティ対策を拡充～（株式会社ベリサーブ）",
      "url": "https://www.scsk.jp/news/2026/group/20261221g.html",
      "date": "2026-12-21"
-    },
-    {
-     "title": "次世代の金融業務を支える統合ブランド「PIACE」を展開 ～第一弾「PIACE Gateway」でSwift API の活用を加速し、業務高度化を支援～",
-     "url": "https://www.scsk.jp/news/2026/press/product/20261218.html",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "企業のAI活用をPoCから本番業務へ「NebulaShift AI-Readyデータ基盤」AWS版を提供開始～業務データを文脈でつなぎ、AIの回答根拠と導入効果を可視化～",
-     "url": "https://www.scsk.jp/news/2026/info/20261215i.html",
-     "date": "2026-12-15"
     }
    ]
   },
@@ -204,13 +204,13 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-23T23:20:01Z",
+   "fetched_at": "2026-12-24T06:29:00Z",
    "ok": true,
    "items": [
     {
      "title": "TISIとJDA、地域企業の社債セキュリティトークン活用拡大に向けた業務提携契約を締結",
      "url": "https://www.tisi.jp/news/2026/tisi_news/20261221_1.html",
-     "date": "2026-12-22"
+     "date": "2026-12-24"
     },
     {
      "title": "TISI、再生可能エネルギーの発電量と電力使用量を1時間単位で照合する「アワリーマッチングサービス」を提供開始",
@@ -238,7 +238,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-23T23:20:01Z",
+   "fetched_at": "2026-12-24T06:29:00Z",
    "ok": true,
    "items": [
     {
@@ -272,7 +272,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-23T23:20:01Z",
+   "fetched_at": "2026-12-24T06:29:00Z",
    "ok": true,
    "items": [
     {
@@ -306,7 +306,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-23T23:20:01Z",
+   "fetched_at": "2026-12-24T06:29:00Z",
    "ok": true,
    "items": [
     {
@@ -340,7 +340,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-23T23:20:01Z",
+   "fetched_at": "2026-12-24T06:29:00Z",
    "ok": true,
    "items": [
     {
