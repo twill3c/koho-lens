@@ -1,13 +1,18 @@
 {
- "generated_at": "2026-12-24T19:01:08Z",
+ "generated_at": "2026-12-25T06:36:42Z",
  "companies": [
   {
    "id": "fujitsu",
    "name": "富士通",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-24T19:01:08Z",
+   "fetched_at": "2026-12-25T06:36:42Z",
    "ok": true,
    "items": [
+    {
+     "title": "Google Distributed Cloud エアギャップにおいてGoogle Cloudと提携し富士通のサーバ・プロセッサ技術を生かした日本のデジタル主権を支えるソブリンクラウド基盤提供を目指す",
+     "url": "https://prtimes.jp/main/html/rd/p/000000656.000093942.html",
+     "date": "2026-12-25"
+    },
     {
      "title": "富士通のSAPデリバリー知見とAIエージェント、SAPの技術を融合し、デリバリーサービスのスピードおよび品質向上を実現する「AI-Driven SAP Deliveryモデル」の確立を推進",
      "url": "https://prtimes.jp/main/html/rd/p/000000655.000093942.html",
@@ -27,11 +32,6 @@
      "title": "Gartner(R) Emerging Market Quadrant for Quantum Computing- Established VendorsレポートでPaceSettersの1社として評価",
      "url": "https://prtimes.jp/main/html/rd/p/000000650.000093942.html",
      "date": "2026-12-08"
-    },
-    {
-     "title": "富士通グループ、CDPの「気候変動」調査で通算9回目の最高評価を獲得",
-     "url": "https://prtimes.jp/main/html/rd/p/000000649.000093942.html",
-     "date": "2026-12-07"
     }
    ]
   },
@@ -39,7 +39,7 @@
    "id": "nec",
    "name": "NEC",
    "source_url": "https://jpn.nec.com/press/index.html",
-   "fetched_at": "2026-12-24T19:01:08Z",
+   "fetched_at": "2026-12-25T06:36:42Z",
    "ok": true,
    "items": [
     {
@@ -73,7 +73,7 @@
    "id": "hitachi",
    "name": "日立製作所",
    "source_url": "https://www.hitachi.com/ja-jp/press/",
-   "fetched_at": "2026-12-24T19:01:08Z",
+   "fetched_at": "2026-12-25T06:36:42Z",
    "ok": true,
    "items": [
     {
@@ -107,7 +107,7 @@
    "id": "nttdata",
    "name": "NTTデータ",
    "source_url": "https://www.nttdata.com/global/ja/news/",
-   "fetched_at": "2026-12-24T19:01:08Z",
+   "fetched_at": "2026-12-25T06:36:42Z",
    "ok": true,
    "items": [
     {
@@ -136,7 +136,7 @@
    "id": "nri",
    "name": "野村総合研究所",
    "source_url": "https://www.nri.com/jp/news/index.html",
-   "fetched_at": "2026-12-24T19:01:08Z",
+   "fetched_at": "2026-12-25T06:36:42Z",
    "ok": true,
    "items": [
     {
@@ -170,7 +170,7 @@
    "id": "scsk",
    "name": "SCSK",
    "source_url": "https://www.scsk.jp/news/2026/index.html",
-   "fetched_at": "2026-12-24T19:01:08Z",
+   "fetched_at": "2026-12-25T06:36:42Z",
    "ok": true,
    "items": [
     {
@@ -204,13 +204,13 @@
    "id": "tis",
    "name": "TIS(TISI)",
    "source_url": "https://www.tisi.jp/news/",
-   "fetched_at": "2026-12-24T19:01:08Z",
+   "fetched_at": "2026-12-25T06:36:42Z",
    "ok": true,
    "items": [
     {
      "title": "TISIとJDA、地域企業の社債セキュリティトークン活用拡大に向けた業務提携契約を締結",
      "url": "https://www.tisi.jp/news/2026/tisi_news/20261221_1.html",
-     "date": "2026-12-24"
+     "date": "2026-12-25"
     },
     {
      "title": "TISI、再生可能エネルギーの発電量と電力使用量を1時間単位で照合する「アワリーマッチングサービス」を提供開始",
@@ -238,7 +238,7 @@
    "id": "accenture",
    "name": "アクセンチュア",
    "source_url": "https://newsroom.accenture.jp/",
-   "fetched_at": "2026-12-24T19:01:08Z",
+   "fetched_at": "2026-12-25T06:36:42Z",
    "ok": true,
    "items": [
     {
@@ -272,7 +272,7 @@
    "id": "ibm",
    "name": "日本IBM",
    "source_url": "https://jp.newsroom.ibm.com/announcements",
-   "fetched_at": "2026-12-24T19:01:08Z",
+   "fetched_at": "2026-12-25T06:36:42Z",
    "ok": true,
    "items": [
     {
@@ -306,7 +306,7 @@
    "id": "nssol",
    "name": "日鉄ソリューションズ",
    "source_url": "https://www.nssol.nipponsteel.com/press/",
-   "fetched_at": "2026-12-24T19:01:08Z",
+   "fetched_at": "2026-12-25T06:36:42Z",
    "ok": true,
    "items": [
     {
@@ -340,7 +340,7 @@
    "id": "canon_its",
    "name": "キヤノンITソリューションズ",
    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease",
-   "fetched_at": "2026-12-24T19:01:08Z",
+   "fetched_at": "2026-12-25T06:36:42Z",
    "ok": true,
    "items": [
     {
